@@ -3,8 +3,14 @@ package com.mhacademy.spokenenglish
 import android.Manifest
 import android.os.Build
 import android.os.Bundle
+import android.content.Intent
+import android.net.Uri
+import android.webkit.WebResourceRequest
+import android.webkit.WebView
+import android.webkit.WebViewClient
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.clickable
@@ -56,6 +62,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.viewinterop.AndroidView
 import kotlinx.coroutines.launch
 
 private val Blue = Color(0xFF0B5CAD)
@@ -66,6 +73,7 @@ sealed interface Screen {
     data object Home : Screen
     data class Day(val day: Int) : Screen
     data class Recall(val day: Int) : Screen
+    data object Grammar : Screen
 }
 
 class MainActivity : ComponentActivity() {
@@ -140,8 +148,10 @@ fun App() {
                     progress = progress,
                     tts = tts,
                     store = store,
-                    onOpenDay = { screen = Screen.Day(it) }
+                    onOpenDay = { screen = Screen.Day(it) },
+                    onOpenGrammar = { screen = Screen.Grammar }
                 )
+                is Screen.Grammar -> GrammarScreen()
                 is Screen.Day -> DayScreen(
                     lesson = days.first { it.day == s.day },
                     progress = progress,
@@ -168,7 +178,8 @@ fun HomeScreen(
     progress: Progress,
     tts: TtsHelper,
     store: ProgressStore,
-    onOpenDay: (Int) -> Unit
+    onOpenDay: (Int) -> Unit,
+    onOpenGrammar: () -> Unit
 ) {
     var query by remember { mutableStateOf("") }
     val learned = progress.learnedWordIds.size
@@ -236,6 +247,23 @@ fun HomeScreen(
                 WordCard(word, dayNum, progress, tts, store)
             }
         } else {
+            item {
+                Card(
+                    modifier = Modifier.fillMaxWidth().clickable { onOpenGrammar() },
+                    colors = CardDefaults.cardColors(containerColor = Color(0xFFEAF3FF))
+                ) {
+                    Column(Modifier.padding(16.dp)) {
+                        Text("📚 Grammar ও English বই", fontSize = 18.sp, fontWeight = FontWeight.Bold, color = Blue)
+                        Spacer(Modifier.height(4.dp))
+                        Text(
+                            "Tense, Narration, Voice, Preposition, Article, Parts of Speech, Sentence Making, HSC Suggestion, বোর্ড প্রশ্নসহ সব grammar প্রজেক্ট এখন এই অ্যাপেই।",
+                            color = Color.DarkGray
+                        )
+                        Spacer(Modifier.height(8.dp))
+                        Button(onClick = onOpenGrammar) { Text("📖 Grammar পড়া শুরু করুন") }
+                    }
+                }
+            }
             item { Text("📅 ৩০ দিনের পাঠ", fontSize = 18.sp, fontWeight = FontWeight.Bold) }
             items(days, key = { it.day }) { lesson ->
                 val lc = lesson.words.count { it.id in progress.learnedWordIds }
@@ -542,4 +570,40 @@ fun RecallScreen(
             }
         }
     }
+}
+
+
+@Composable
+fun GrammarScreen() {
+    var webView by remember { mutableStateOf<WebView?>(null) }
+    BackHandler(enabled = webView?.canGoBack() == true) { webView?.goBack() }
+    AndroidView(
+        modifier = Modifier.fillMaxSize(),
+        factory = { ctx ->
+            WebView(ctx).apply {
+                settings.javaScriptEnabled = true
+                settings.allowFileAccess = true
+                settings.allowContentAccess = true
+                settings.domStorageEnabled = true
+                webViewClient = object : WebViewClient() {
+                    override fun shouldOverrideUrlLoading(
+                        view: WebView?,
+                        request: WebResourceRequest?
+                    ): Boolean {
+                        val url = request?.url?.toString() ?: return false
+                        return if (url.startsWith("file:///android_asset/")) {
+                            false
+                        } else {
+                            // External links (e.g. MH Academy hub) open in the browser.
+                            ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
+                            true
+                        }
+                    }
+                }
+                loadUrl("file:///android_asset/grammar/index.html")
+                webView = this
+            }
+        },
+        onRelease = { it.destroy() }
+    )
 }

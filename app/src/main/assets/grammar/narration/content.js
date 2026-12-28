@@ -1,0 +1,2036 @@
+const bookData = [
+    {
+        title: "১. Narration বা উক্তি পরিচিতি",
+        content: `
+            <h2>Narration কী?</h2>
+            <p>বক্তার কথা অন্যের নিকট বর্ণনা করাকেই Narration বা উক্তি বলে।</p>
+            
+            
+
+            <div class="rule-box">
+                <strong>Narration ২ প্রকার:</strong>
+                <ul>
+                    <li><strong>1. Direct Speech (প্রত্যক্ষ উক্তি):</strong> বক্তার কথা হুবহু তার নিজের ভাষায় বলা।<br>
+                    Example: He said, "I am ill."</li>
+                    
+                    <li><strong>2. Indirect Speech (পরোক্ষ উক্তি):</strong> বক্তার কথা অন্যের ভাষায় পরিবর্তন করে বলা।<br>
+                    Example: He said that he was ill.</li>
+                </ul>
+            </div>
+        `
+    },
+    {
+        title: "২. Narration এর দুটি অংশ",
+        content: `
+            <h2>Reporting Verb & Reported Speech</h2>
+            <p>Narration পরিবর্তনের জন্য এই দুটি অংশ চিনে রাখা খুব জরুরি।</p>
+            
+            <div class="example-box">
+                <p><strong>He said to me, "I eat rice."</strong></p>
+            </div>
+
+            <ul>
+                <li><strong>Reporting Verb:</strong> ইনভার্টেড কমার বাইরের অংশ। (He said to me)</li>
+                <li><strong>Reported Speech:</strong> ইনভার্টেড কমার ভেতরের অংশ। ("I eat rice")</li>
+            </ul>
+            
+            
+        `
+    },
+    {
+        title: "৩. ন্যারেশন পরিবর্তনের মৌলিক নিয়ম",
+        content: `
+            <h2>মূল ৫টি পরিবর্তন</h2>
+            <p>Direct থেকে Indirect করার সময় ৫টি জায়গায় পরিবর্তন করতে হয়:</p>
+            
+            <ol>
+                <li>Reporting Verb এর পরিবর্তন (Said to -> Told/Asked etc.)</li>
+                <li>Inverted Comma উঠে গিয়ে Conjunction বসানো (That/If/To)।</li>
+                <li>Person বা ব্যক্তি পরিবর্তন।</li>
+                <li>Tense বা কাল পরিবর্তন।</li>
+                <li>Time & Place (নৈকট্যবাচক শব্দ) পরিবর্তন।</li>
+            </ol>
+        `
+    },
+    {
+        title: "৪. Person বা ব্যক্তি পরিবর্তন (গুরুত্বপূর্ণ)",
+        content: `
+            <h2>Person পরিবর্তনের নিয়ম (SON Formula)</h2>
+            <p>Reported Speech এর Person গুলো নিচের নিয়মে বদলাবে:</p>
+            
+            <div class="rule-box">
+                <ul>
+                    <li><strong>1st Person (I, We):</strong> Reporting Verb এর <strong>Subject</strong> অনুযায়ী বদলায়।</li>
+                    <li><strong>2nd Person (You):</strong> Reporting Verb এর <strong>Object</strong> অনুযায়ী বদলায়।</li>
+                    <li><strong>3rd Person (He, She):</strong> কোনো পরিবর্তন হয় না।</li>
+                </ul>
+            </div>
+
+            <div class="example-box">
+                <p><strong>D:</strong> He said to me, "<strong>I</strong> like <strong>your</strong> pen."</p>
+                <p><strong>I:</strong> He told me that <strong>he</strong> liked <strong>my</strong> pen.</p>
+            </div>
+        `
+    },
+    {
+        title: "৫. Tense পরিবর্তনের নিয়ম (চার্ট)",
+        content: `
+            <h2>Tense পরিবর্তনের তালিকা</h2>
+            <p>Reporting Verb যদি Past Tense হয়, তবে ভেতরের Tense এভাবে বদলাবে:</p>
+            
+            <table border="1">
+                <tr><th>Direct</th><th>Indirect</th></tr>
+                <tr><td>Present Indefinite</td><td>Past Indefinite</td></tr>
+                <tr><td>Present Continuous</td><td>Past Continuous</td></tr>
+                <tr><td>Present Perfect</td><td>Past Perfect</td></tr>
+                <tr><td>Past Indefinite</td><td>Past Perfect (খুবই জরুরি)</td></tr>
+                <tr><td>Past Continuous</td><td>Past Perfect Cont.</td></tr>
+            </table>
+            
+            
+        `
+    },
+    {
+        title: "৬. শব্দ বা সময় পরিবর্তন (Time & Place)",
+        content: `
+            <h2>নৈকট্যবাচক শব্দ পরিবর্তন</h2>
+            <p>Direct Speech এ কাছের শব্দ থাকলে Indirect এ দূরের শব্দ হয়।</p>
+            
+            <div class="example-box">
+                <ul>
+                    <li>Now → Then</li>
+                    <li>Here → There</li>
+                    <li>Today → That day</li>
+                    <li>Tomorrow → The next day</li>
+                    <li>Yesterday → The previous day</li>
+                    <li>This → That</li>
+                    <li>Come → Go (কিছু ক্ষেত্রে)</li>
+                </ul>
+            </div>
+        `
+    },
+    {
+        title: "৭. Assertive Sentence (বিবৃতিমূলক)",
+        content: `
+            <h2>Assertive Sentence এর নিয়ম</h2>
+            <ul>
+                <li>Reporting Verb: <strong>said to</strong> এর পরিবর্তে <strong>told</strong> বসে।</li>
+                <li>Comma: উঠে গিয়ে <strong>that</strong> বসে।</li>
+            </ul>
+
+            <div class="rule-box">
+                Sub + told + Obj + that + Sub + Verb + Obj
+            </div>
+
+            <h3>Examples:</h3>
+            <p><strong>D:</strong> Rahim said to me, "I play football."<br>
+            <strong>I:</strong> Rahim told me that he played football.</p>
+        `
+    },
+    {
+        title: "৮. Assertive - Universal Truth",
+        content: `
+            <h2>চিরন্তন সত্য (Universal Truth)</h2>
+            <p>Reported Speech টি যদি চিরন্তন সত্য বা অভ্যাসগত কর্ম হয়, তবে Tense এর কোনো পরিবর্তন হয় না। শুধু Person বদলাতে পারে।</p>
+
+            <div class="example-box">
+                <p><strong>D:</strong> Father said, "The earth moves round the sun."</p>
+                <p><strong>I:</strong> Father said that the earth moves round the sun. (Moved হবে না)</p>
+                
+                <p><strong>D:</strong> He said, "Honesty is the best policy."</p>
+                <p><strong>I:</strong> He said that honesty is the best policy.</p>
+            </div>
+        `
+    },
+    {
+        title: "৯. Interrogative (Auxiliary Verb)",
+        content: `
+            <h2>প্রশ্নবোধক বাক্য (সাহায্যকারী ভার্ব দিয়ে শুরু)</h2>
+            <p>যদি প্রশ্নটি Am, is, are, do, did, have ইত্যাদি দিয়ে শুরু হয়।</p>
+
+            <div class="rule-box">
+                <ol>
+                    <li>Said to → <strong>Asked</strong></li>
+                    <li>Comma → <strong>If</strong> / <strong>Whether</strong></li>
+                    <li>বাকি অংশ Assertive (Subject আগে, Verb পরে) হয়ে যায়।</li>
+                </ol>
+            </div>
+
+            <p><strong>D:</strong> He said to me, "Are you ill?"<br>
+            <strong>I:</strong> He asked me <strong>if</strong> I was ill.</p>
+        `
+    },
+    {
+        title: "১০. Interrogative (Wh-Words)",
+        content: `
+            <h2>Wh-Question এর নিয়ম</h2>
+            <p>যদি প্রশ্নটি What, Where, Who, When, How দিয়ে শুরু হয়, তবে <strong>If বসে না</strong>। ঐ Wh-word টিই বসে যায়।</p>
+
+            <div class="example-box">
+                <p><strong>D:</strong> He said to me, "What is your name?"</p>
+                <p><strong>I:</strong> He asked me <strong>what</strong> my name was.</p>
+                
+                <p><strong>D:</strong> Father said, "Where are you going?"</p>
+                <p><strong>I:</strong> Father asked me <strong>where</strong> I was going.</p>
+            </div>
+        `
+    },
+    {
+        title: "১১. Imperative Sentence (আদেশ/উপদেশ)",
+        content: `
+            <h2>আদেশ, উপদেশ, অনুরোধ</h2>
+            <p>বাক্যের ভাব অনুযায়ী Reporting Verb বদলায়:</p>
+            <ul>
+                <li>আদেশ → <strong>Ordered</strong></li>
+                <li>উপদেশ → <strong>Advised</strong></li>
+                <li>অনুরোধ → <strong>Requested</strong></li>
+                <li>কিছু না বুঝলে → <strong>Told</strong></li>
+                <li>Comma উঠে → <strong>To</strong> বসে।</li>
+            </ul>
+
+            <p><strong>D:</strong> Father said to me, "Do not run in the sun."<br>
+            <strong>I:</strong> Father <strong>advised</strong> me <strong>not to</strong> run in the sun.</p>
+        `
+    },
+    {
+        title: "১২. Imperative with 'Let' (প্রস্তাব)",
+        content: `
+            <h2>Let's / Let us থাকলে (প্রস্তাব)</h2>
+            <p>যদি Let us থাকে, তবে তা দ্বারা প্রস্তাব বোঝায়।</p>
+
+            <div class="rule-box">
+                <li>Said to → <strong>Proposed to / Suggested</strong></li>
+                <li>Comma → <strong>That</strong></li>
+                <li>Sub + <strong>should</strong> + Verb</li>
+            </div>
+
+            <p><strong>D:</strong> He said to me, "Let us go out."<br>
+            <strong>I:</strong> He proposed to me that <strong>we should</strong> go out.</p>
+        `
+    },
+    {
+        title: "১৩. Imperative with 'Let' (অন্যান্য)",
+        content: `
+            <h2>Let me / Let him থাকলে</h2>
+            <p>যদি Let এর পর Us না থাকে (যেমন: me, him, her), তবে প্রস্তাব বোঝায় না। অনুমতি বা অনুরোধ বোঝায়।</p>
+
+            <div class="rule-box">
+                <li>Said to → <strong>Requested / Told</strong></li>
+                <li>Comma → <strong>That</strong></li>
+                <li>Sub + <strong>might / might be allowed to</strong> + Verb</li>
+            </div>
+
+            <p><strong>D:</strong> He said, "Let me come in."<br>
+            <strong>I:</strong> He requested that he <strong>might</strong> come in.</p>
+        `
+    },
+    {
+        title: "১৪. Optative Sentence (ইচ্ছা/প্রার্থনা)",
+        content: `
+            <h2>Optative Sentence এর নিয়ম</h2>
+            <p>May আল্লাহ তোমার মঙ্গল করুন - এমন বাক্যে:</p>
+
+            <ul>
+                <li>Said to → <strong>Wished / Prayed</strong></li>
+                <li>Comma → <strong>That</strong></li>
+                <li>Structure: Sub + <strong>might</strong> + Verb</li>
+            </ul>
+
+            <p><strong>D:</strong> Mother said to me, "May you be happy."<br>
+            <strong>I:</strong> Mother <strong>wished</strong> that I <strong>might</strong> be happy.</p>
+        `
+    },
+    {
+        title: "১৫. Exclamatory Sentence (আনন্দ/দুঃখ)",
+        content: `
+            <h2>Exclamatory Sentence এর নিয়ম</h2>
+            <p>আবেগ অনুযায়ী Reporting Verb বদলায়:</p>
+            <ul>
+                <li>আনন্দ (Hurrah) → <strong>Exclaimed with joy</strong></li>
+                <li>দুঃখ (Alas) → <strong>Exclaimed with sorrow</strong></li>
+                <li>Comma → <strong>That</strong></li>
+            </ul>
+
+            <p><strong>D:</strong> He said, "Hurrah! We have won."<br>
+            <strong>I:</strong> He <strong>exclaimed with joy that</strong> they had won.</p>
+        `
+    },
+    {
+        title: "১৬. Exclamatory (What/How)",
+        content: `
+            <h2>What বা How দিয়ে শুরু হলে</h2>
+            <p>What/How উঠে গিয়ে Adjective এর আগে <strong>Very</strong> বা Noun এর আগে <strong>Great</strong> বসে।</p>
+
+            <div class="example-box">
+                <p><strong>D:</strong> He said, "What a fool I am!"</p>
+                <p><strong>I:</strong> He exclaimed with sorrow that he was a <strong>great</strong> fool.</p>
+                
+                <p><strong>D:</strong> She said, "How beautiful the bird is!"</p>
+                <p><strong>I:</strong> She exclaimed with joy that the bird was <strong>very</strong> beautiful.</p>
+            </div>
+        `
+    },
+    {
+        title: "১৭. Vocative Case (সম্বোধন)",
+        content: `
+            <h2>কাউকে নাম ধরে ডাকলে</h2>
+            <p>Direct Speech এ যদি কাউকে সম্বোধন করা হয় (যেমন: Friends, Brother), তবে Addressing as ব্যবহার করতে হয়।</p>
+
+            <div class="rule-box">
+                <strong>Addressing as + (শব্দ) + Sub + Verb...</strong>
+            </div>
+
+            <p><strong>D:</strong> "Friends, listen to me," he said.<br>
+            <strong>I:</strong> <strong>Addressing them as friends,</strong> he told them to listen to him.</p>
+        `
+    },
+    {
+        title: "১৮. Sir / Madam / Good Morning",
+        content: `
+            <h2>Sir বা সম্মানসূচক শব্দ</h2>
+            <ul>
+                <li><strong>Sir:</strong> থাকলে <strong>Respectfully</strong> ব্যবহার করতে হয়।</li>
+                <li><strong>Good Morning/Evening:</strong> থাকলে <strong>Wished</strong> বসে।</li>
+                <li><strong>Good Bye:</strong> থাকলে <strong>Bade</strong> বসে।</li>
+            </ul>
+
+            <p><strong>D:</strong> The boy said to the teacher, "Sir, lend me a pen."<br>
+            <strong>I:</strong> The boy requested the teacher <strong>respectfully</strong> to lend him a pen.</p>
+        `
+    },
+    {
+        title: "১৯. Must এর বিশেষ পরিবর্তন",
+        content: `
+            <h2>Must থাকলে কী হয়?</h2>
+            <ul>
+                <li>সাধারণ অর্থে Must থাকলে → <strong>Had to</strong> হয়।</li>
+                <li>চিরকালীন বাধ্যবাধকতা (Universal Obligation) বোঝালে Must অপরিবর্তিত থাকে।</li>
+            </ul>
+
+            <div class="example-box">
+                <p><strong>D:</strong> He said, "I must write a letter."<br>
+                <strong>I:</strong> He said that he <strong>had to</strong> write a letter.</p>
+                
+                <p><strong>D:</strong> Teacher said, "Man must die."<br>
+                <strong>I:</strong> Teacher said that man <strong>must</strong> die. (পরিবর্তন হবে না)</p>
+            </div>
+        `
+    },
+    {
+        title: "২০. Passage Narration: ভূমিকা",
+        content: `
+            <h2>Passage Narration কী?</h2>
+            <p>যখন বিচ্ছিন্ন বাক্যের বদলে পুরো একটি অনুচ্ছেদ বা কথোপকথন দেওয়া থাকে। এটি করার জন্য পুরো প্যাসেজটি আগে পড়ে বক্তা (Speaker) এবং শ্রোতা (Listener) নির্ণয় করতে হয়।</p>
+            
+            
+            
+            <p>একই বক্তা পর পর একাধিক কথা বললে:<br>
+            <strong>added that / further added that / also asked</strong> ব্যবহার করতে হয়।</p>
+        `
+    },
+    {
+        title: "২১. Passage Rule: Yes / No",
+        content: `
+            <h2>Yes বা No থাকলে</h2>
+            <ul>
+                <li><strong>Yes:</strong> Replied in the affirmative.</li>
+                <li><strong>No:</strong> Replied in the negative.</li>
+            </ul>
+
+            <p><strong>D:</strong> "Have you done it?" said Rina. "No," said Mina.<br>
+            <strong>I:</strong> Rina asked Mina if she had done it. Mina <strong>replied in the negative</strong>.</p>
+        `
+    },
+    {
+        title: "২২. Passage Rule: Thank You",
+        content: `
+            <h2>Thank you / By Allah</h2>
+            <ul>
+                <li><strong>Thank you:</strong> Sub + thanked + Obj.</li>
+                <li><strong>By Allah/God:</strong> Swearing by Allah.</li>
+            </ul>
+
+            <div class="example-box">
+                <p><strong>D:</strong> He said to me, "Thank you."<br>
+                <strong>I:</strong> He <strong>thanked</strong> me.</p>
+                
+                <p><strong>D:</strong> "By Allah, I will not leave you," he said.<br>
+                <strong>I:</strong> <strong>Swearing by Allah,</strong> he said that he would not leave me.</p>
+            </div>
+        `
+    },
+    {
+        title: "২৩. ব্যতিক্রমী নিয়ম (Exceptions)",
+        content: `
+            <h2>কিছু ব্যতিক্রম</h2>
+            <p>১. Reporting Verb Present/Future Tense হলে ভেতরের Tense বদলায় না।</p>
+            <p><strong>D:</strong> He says, "I am ill."<br>
+            <strong>I:</strong> He says that he is ill. (was হবে না)</p>
+
+            <p>২. Unreal Past (It is time, wish) থাকলে Tense বদলায় না।<br>
+            <strong>D:</strong> He said, "I wish I were a bird."<br>
+            <strong>I:</strong> He said that he wished he were a bird.</p>
+        `
+    },
+    {
+        title: "২৪. Practice Exercise (অনুশীলন)",
+        content: `
+            <h2>নিজে চেষ্টা করুন</h2>
+            <ol>
+                <li>He said to me, "Do you know me?"</li>
+                <li>Mother said, "May you live long."</li>
+                <li>"What a nice flower it is!" he said.</li>
+                <li>He said, "Let us play football."</li>
+            </ol>
+
+            <div class="rule-box">
+                <h3>Answers:</h3>
+                <ol>
+                    <li>He asked me if I knew him.</li>
+                    <li>Mother wished that I might live long.</li>
+                    <li>He exclaimed with joy that it was a very nice flower.</li>
+                    <li>He proposed that we should play football.</li>
+                </ol>
+            </div>
+        `
+    },
+    {
+        title: "২৫. লেখক পরিচিতি ও সমাপ্তি",
+        content: `
+            <h2>Narration কোর্স সমাপ্তি</h2>
+            <p>অভিনন্দন! আপনি ইংরেজি গ্রামারের অন্যতম কঠিন টপিকটি শেষ করেছেন। Passage Narration বেশি বেশি প্র্যাকটিস করলে এটি পানির মতো সহজ হয়ে যাবে।</p>
+            
+            <div style="text-align:center; margin-top:20px;">
+                
+
+[Image of author]
+
+                <h3>মঞ্জুরুল হক</h3>
+                <p>প্রভাষক, অর্থনীতি</p>
+                <hr>
+                <p>📞 মোবাইল: ০১৭১৫২৪৭৫৮৮</p>
+                <p>💬 WhatsApp: 01715247588</p>
+                <p>📧 মেইল: monjurul.jusc@gmail.com</p>
+                <p>🌐 <a href="https://www.facebook.com/himel.hemu" target="_blank">ফেসবুক প্রোফাইল</a></p>
+            </div>
+            
+            <p style="text-align:center; margin-top:30px; color:#555;">
+                শিক্ষাই জাতির মেরুদণ্ড।
+            </p>
+        `
+    },
+    {
+        title: "১. Voice বা বাচ্য পরিচিতি",
+        content: `
+            <h2>Voice কাকে বলে?</h2>
+            <p>Voice বা বাচ্য হলো Verb এর গঠন, যার মাধ্যমে বোঝা যায় Subject (কর্তা) কাজটি নিজে করছে নাকি কাজটি তার ওপর এসে পড়ছে।</p>
+            
+            
+
+            <div class="rule-box">
+                <strong>Voice ২ প্রকার:</strong>
+                <ul>
+                    <li><strong>1. Active Voice:</strong> কর্তা নিজে কাজ করে। (I eat rice.)</li>
+                    <li><strong>2. Passive Voice:</strong> কাজ কর্তার দ্বারা করা হয়। (Rice is eaten by me.)</li>
+                </ul>
+            </div>
+        `
+    },
+    {
+        title: "২. Active থেকে Passive করার মূল নিয়ম",
+        content: `
+            <h2>মৌলিক ৫টি নিয়ম</h2>
+            <p>Active থেকে Passive করতে হলে এই ৫টি ধাপ মানতেই হবে:</p>
+            
+            <div class="rule-box">
+                <ol>
+                    <li>Active এর <strong>Object</strong> টি Passive এর <strong>Subject</strong> হবে।</li>
+                    <li>Tense ও Person অনুযায়ী <strong>Auxiliary Verb</strong> বসবে।</li>
+                    <li>মূল Verb এর <strong>Past Participle (V3)</strong> হবে।</li>
+                    <li>Preposition বসবে (সাধারণত <strong>by</strong>)।</li>
+                    <li>Active এর <strong>Subject</strong> টি Passive এর <strong>Object</strong> হবে।</li>
+                </ol>
+            </div>
+            
+        `
+    },
+    {
+        title: "৩. Subject ও Object পরিবর্তন",
+        content: `
+            <h2>Pronoun পরিবর্তনের তালিকা</h2>
+            <p>Subject যখন Object হয়, তখন তার রূপ বদলে যায়। এই চার্টটি মুখস্থ রাখা জরুরি।</p>
+            
+            <table border="1">
+                <tr><th>Subject (Active)</th><th>Object (Passive)</th></tr>
+                <tr><td>I (আমি)</td><td>Me (আমাকে)</td></tr>
+                <tr><td>We (আমরা)</td><td>Us (আমাদেরকে)</td></tr>
+                <tr><td>You</td><td>You</td></tr>
+                <tr><td>He</td><td>Him</td></tr>
+                <tr><td>She</td><td>Her</td></tr>
+                <tr><td>They</td><td>Them</td></tr>
+                <tr><td>It / Rahim</td><td>It / Rahim (নামের পরিবর্তন হয় না)</td></tr>
+            </table>
+        `
+    },
+    {
+        title: "৪. Present Indefinite Tense",
+        content: `
+            <h2>Present Indefinite এর Voice Change</h2>
+            
+            <div class="rule-box">
+                <strong>Structure:</strong><br>
+                Obj(Sub) + am/is/are + V3 + by + Sub(Obj)
+            </div>
+
+            <h3>Examples:</h3>
+            <ul>
+                <li><strong>Active:</strong> I eat rice.</li>
+                <li><strong>Passive:</strong> Rice <strong>is eaten</strong> by me.</li>
+            </ul>
+            <ul>
+                <li><strong>Active:</strong> He plays football.</li>
+                <li><strong>Passive:</strong> Football <strong>is played</strong> by him.</li>
+            </ul>
+        `
+    },
+    {
+        title: "৫. Present Continuous Tense",
+        content: `
+            <h2>Present Continuous এর Voice Change</h2>
+            <p>Continuous মানেই Passive এ 'being' যুক্ত হবে।</p>
+
+            <div class="rule-box">
+                <strong>Structure:</strong><br>
+                Obj(Sub) + am being / is being / are being + V3 + by + Sub(Obj)
+            </div>
+
+            <div class="example-box">
+                <p><strong>A:</strong> I am writing a letter.<br>
+                <strong>P:</strong> A letter <strong>is being written</strong> by me.</p>
+                
+                <p><strong>A:</strong> They are building a house.<br>
+                <strong>P:</strong> A house <strong>is being built</strong> by them.</p>
+            </div>
+        `
+    },
+    {
+        title: "৬. Present Perfect Tense",
+        content: `
+            <h2>Present Perfect এর Voice Change</h2>
+            <p>Perfect টেন্সে 'been' যুক্ত হয়।</p>
+
+            <div class="rule-box">
+                <strong>Structure:</strong><br>
+                Obj(Sub) + have been / has been + V3 + by + Sub(Obj)
+            </div>
+
+            <div class="example-box">
+                <p><strong>A:</strong> He has done the work.<br>
+                <strong>P:</strong> The work <strong>has been done</strong> by him.</p>
+            </div>
+            <div class="note-box">Note: 3rd Person Singular হলে 'has' বসে, বাকি সব ক্ষেত্রে 'have'.</div>
+        `
+    },
+    {
+        title: "৭. Past Indefinite Tense",
+        content: `
+            <h2>Past Indefinite এর Voice Change</h2>
+            
+            <div class="rule-box">
+                <strong>Structure:</strong><br>
+                Obj(Sub) + was / were + V3 + by + Sub(Obj)
+            </div>
+
+            <h3>Examples:</h3>
+            <ul>
+                <li><strong>A:</strong> I saw a bird.</li>
+                <li><strong>P:</strong> A bird <strong>was seen</strong> by me.</li>
+            </ul>
+            <ul>
+                <li><strong>A:</strong> She broke the glass.</li>
+                <li><strong>P:</strong> The glass <strong>was broken</strong> by her.</li>
+            </ul>
+        `
+    },
+    {
+        title: "৮. Past Continuous Tense",
+        content: `
+            <h2>Past Continuous এর Voice Change</h2>
+            
+            <div class="rule-box">
+                <strong>Structure:</strong><br>
+                Obj(Sub) + was being / were being + V3 + by + Sub(Obj)
+            </div>
+
+            <div class="example-box">
+                <p><strong>A:</strong> He was reading a book.<br>
+                <strong>P:</strong> A book <strong>was being read</strong> by him.</p>
+            </div>
+        `
+    },
+    {
+        title: "৯. Past Perfect Tense",
+        content: `
+            <h2>Past Perfect এর Voice Change</h2>
+            
+            <div class="rule-box">
+                <strong>Structure:</strong><br>
+                Obj(Sub) + had been + V3 + by + Sub(Obj)
+            </div>
+
+            <div class="example-box">
+                <p><strong>A:</strong> We had dug the canal.<br>
+                <strong>P:</strong> The canal <strong>had been dug</strong> by us.</p>
+            </div>
+            <p>Note: এখানে সবার সাথেই 'had been' বসে।</p>
+        `
+    },
+    {
+        title: "১০. Future Indefinite Tense",
+        content: `
+            <h2>Future Indefinite এর Voice Change</h2>
+            
+            <div class="rule-box">
+                <strong>Structure:</strong><br>
+                Obj(Sub) + shall be / will be + V3 + by + Sub(Obj)
+            </div>
+
+            <h3>Examples:</h3>
+            <ul>
+                <li><strong>A:</strong> I will help you.</li>
+                <li><strong>P:</strong> You <strong>will be helped</strong> by me.</li>
+            </ul>
+            <ul>
+                <li><strong>A:</strong> She will buy a car.</li>
+                <li><strong>P:</strong> A car <strong>will be bought</strong> by her.</li>
+            </ul>
+        `
+    },
+    {
+        title: "১১. Future Continuous Tense",
+        content: `
+            <h2>Future Continuous এর Voice Change</h2>
+            <p>এর ব্যবহার কম, তবুও জেনে রাখা ভালো।</p>
+            
+            <div class="rule-box">
+                <strong>Structure:</strong><br>
+                will be being / shall be being + V3 + by + Sub(Obj)
+            </div>
+
+            <p><strong>A:</strong> He will be doing the sum.<br>
+            <strong>P:</strong> The sum <strong>will be being done</strong> by him.</p>
+        `
+    },
+    {
+        title: "১২. Future Perfect Tense",
+        content: `
+            <h2>Future Perfect এর Voice Change</h2>
+            
+            <div class="rule-box">
+                <strong>Structure:</strong><br>
+                will have been / shall have been + V3 + by + Sub(Obj)
+            </div>
+
+            <div class="example-box">
+                <p><strong>A:</strong> I will have finished the job.<br>
+                <strong>P:</strong> The job <strong>will have been finished</strong> by me.</p>
+            </div>
+        `
+    },
+    {
+        title: "১৩. Modal Auxiliary Verb",
+        content: `
+            <h2>Modals (Can, Could, Should, Must)</h2>
+            <p>Modal Verb থাকলে 'be' যোগ করতে হয়।</p>
+            
+            <div class="rule-box">
+                <strong>Structure:</strong><br>
+                Modal + be + V3
+            </div>
+
+            <ul>
+                <li><strong>A:</strong> You can do it.<br><strong>P:</strong> It <strong>can be done</strong> by you.</li>
+                <li><strong>A:</strong> We should respect elders.<br><strong>P:</strong> Elders <strong>should be respected</strong> by us.</li>
+                <li><strong>A:</strong> You must write it.<br><strong>P:</strong> It <strong>must be written</strong> by you.</li>
+            </ul>
+        `
+    },
+    {
+        title: "১৪. Imperative Sentence (আদেশ)",
+        content: `
+            <h2>আদেশমূলক বাক্যের Voice Change</h2>
+            <p>বাক্য মূল Verb দিয়ে শুরু হলে 'Let' ব্যবহার করতে হয়।</p>
+            
+            <div class="rule-box">
+                <strong>Structure:</strong><br>
+                Let + Object + be + V3
+            </div>
+
+            <div class="example-box">
+                <p><strong>A:</strong> Do the work.<br>
+                <strong>P:</strong> <strong>Let</strong> the work <strong>be done</strong>.</p>
+                
+                <p><strong>A:</strong> Open the door.<br>
+                <strong>P:</strong> Let the door be opened.</p>
+            </div>
+        `
+    },
+    {
+        title: "১৫. Imperative Sentence (নিষেধ ও অনুরোধ)",
+        content: `
+            <h2>নিষেধ (Do not):</h2>
+            <p><strong>A:</strong> Do not play football.<br>
+            <strong>P:</strong> <strong>Let not</strong> football be played.</p>
+
+            <h2>অনুরোধ (Please):</h2>
+            <p>Please থাকলে 'You are requested to' বসে।</p>
+            <p><strong>A:</strong> Please help me.<br>
+            <strong>P:</strong> <strong>You are requested to</strong> help me.</p>
+        `
+    },
+    {
+        title: "১৬. Interrogative Sentence (Auxiliary)",
+        content: `
+            <h2>প্রশ্নবোধক বাক্যের Voice Change (Do/Did/Have)</h2>
+            <p>প্রথমে বাক্যটিকে মনে মনে Assertive করে নিতে হয়, তারপর Passive করে আবার প্রশ্নবোধক করতে হয়।</p>
+            
+            <div class="example-box">
+                <p><strong>A:</strong> Do you eat rice?<br>
+                <strong>P:</strong> <strong>Is</strong> rice eaten by you?</p>
+                
+                <p><strong>A:</strong> Did he play football?<br>
+                <strong>P:</strong> <strong>Was</strong> football played by him?</p>
+            </div>
+        `
+    },
+    {
+        title: "১৭. Interrogative Sentence (Wh-Word)",
+        content: `
+            <h2>Wh-Question এর নিয়ম</h2>
+            
+            <div class="rule-box">
+                <strong>Who</strong> থাকলে <strong>By whom</strong> বসে।<br>
+                <strong>Whom</strong> থাকলে <strong>Who</strong> বসে।<br>
+                বাকি সব (What, When, Where) অপরিবর্তিত থাকে।
+            </div>
+
+            <ul>
+                <li><strong>A:</strong> Who broke the glass?<br>
+                <strong>P:</strong> <strong>By whom</strong> was the glass broken?</li>
+                
+                <li><strong>A:</strong> What do you want?<br>
+                <strong>P:</strong> What is wanted by you?</li>
+            </ul>
+        `
+    },
+    {
+        title: "১৮. Double Object (দুটি কর্ম)",
+        content: `
+            <h2>দুটি Object থাকলে কী করব?</h2>
+            <p>বাক্যে দুটি Object (ব্যক্তি ও বস্তু) থাকলে যেকোনো একটিকে Subject করা যায়। তবে ব্যক্তিবাচক Object কে Subject করা ভালো।</p>
+            
+            <p><strong>A:</strong> He gave me a pen.</p>
+            
+            <div class="example-box">
+                <p><strong>Method 1:</strong> I was given a pen by him. (Better)</p>
+                <p><strong>Method 2:</strong> A pen was given me by him.</p>
+            </div>
+        `
+    },
+    {
+        title: "১৯. Reflexive Object (Myself, Himself)",
+        content: `
+            <h2>Reflexive Pronoun এর নিয়ম</h2>
+            <p>Myself, Yourself, Himself থাকলে Subject পরিবর্তন হয় না।</p>
+            
+            <div class="rule-box">
+                Structure: Sub + Aux + V3 + by + Reflexive Obj
+            </div>
+
+            <ul>
+                <li><strong>A:</strong> He killed himself.<br>
+                <strong>P:</strong> He was killed by himself.</li>
+                
+                <li><strong>A:</strong> She fans herself.<br>
+                <strong>P:</strong> She is fanned by herself.</li>
+            </ul>
+        `
+    },
+    {
+        title: "২০. Factitive Object",
+        content: `
+            <h2>Factitive Object কী?</h2>
+            <p>কিছু Verb (Make, Appoint, Elect, Select) এর পর Object থাকা সত্ত্বেও অর্থ পূর্ণ হয় না, অতিরিক্ত শব্দ লাগে। তাকে Factitive Object বলে।</p>
+            
+            <p><strong>A:</strong> We made him captain. (এখানে Captain হলো Factitive Object)</p>
+            
+            <div class="note-box">
+                Passive করার সময় মূল Object (Him -> He) কে Subject করতে হয়। Factitive Object (Captain) জায়গাতেই থাকে।
+            </div>
+            
+            <p><strong>P:</strong> He was made captain by us.</p>
+        `
+    },
+    {
+        title: "২১. Quasi-Passive Voice",
+        content: `
+            <h2>Quasi-Passive (আধা-প্যাসিভ)</h2>
+            <p>যে বাক্য দেখতে Active কিন্তু অর্থ Passive এর মতো।</p>
+            
+            <div class="example-box">
+                <p><strong>A:</strong> Rice sells cheap. (চাল সস্তা বিক্রি হয়)<br>
+                <strong>P:</strong> Rice is sold cheap.</p>
+                
+                <p><strong>A:</strong> Honey tastes sweet.<br>
+                <strong>P:</strong> Honey is sweet <strong>when it is tasted</strong>.</p>
+            </div>
+        `
+    },
+    {
+        title: "২২. Preposition 'By' ছাড়া অন্য কিছু",
+        content: `
+            <h2>সব সময় 'By' বসে না</h2>
+            <p>কিছু নির্দিষ্ট Verb এর পর By এর পরিবর্তে অন্য Preposition বসে।</p>
+            
+            <ul>
+                <li><strong>Know -> to:</strong> I know him. -> He is known <strong>to</strong> me.</li>
+                <li><strong>Satisfy -> with:</strong> The work satisfied me. -> I was satisfied <strong>with</strong> the work.</li>
+                <li><strong>Annoy -> at/with:</strong> He annoyed me. -> I was annoyed <strong>with</strong> him.</li>
+                <li><strong>Contain -> in:</strong> The box contains pens. -> Pens are contained <strong>in</strong> the box.</li>
+            </ul>
+        `
+    },
+    {
+        title: "২৩. Infinitive (To + Verb)",
+        content: `
+            <h2>Infinitive যুক্ত বাক্যের Voice</h2>
+            <p>To + Verb থাকলে Passive এ <strong>To be + V3</strong> হয়।</p>
+            
+            <div class="example-box">
+                <p><strong>A:</strong> I have to do it.<br>
+                <strong>P:</strong> It has <strong>to be done</strong> by me.</p>
+                
+                <p><strong>A:</strong> He is going to open a shop.<br>
+                <strong>P:</strong> A shop is going <strong>to be opened</strong> by him.</p>
+            </div>
+        `
+    },
+    {
+        title: "২৪. ব্যতিক্রম ও টিপস (Advanced)",
+        content: `
+            <h2>কিছু ব্যতিক্রম নিয়ম</h2>
+            
+            <h3>Complex Sentence:</h3>
+            <p><strong>A:</strong> I know that he did the work.<br>
+            <strong>P:</strong> It is known to me that the work was done by him.</p>
+
+            <h3>Intransitive Verb এর Passive হয় না:</h3>
+            <p>Go, Sleep, Die, Come ইত্যাদি Verb এর সাধারণ Passive হয় না।</p>
+            <p>Active: He goes to school. (এর Passive হবে না)</p>
+            
+            
+        `
+    },
+    {
+        title: "২৫. লেখক পরিচিতি ও সমাপ্তি",
+        content: `
+            <h2>Voice Change কোর্স সমাপ্তি</h2>
+            <p>শুভেচ্ছা! আপনি Voice Change এর সম্পূর্ণ কোর্স শেষ করেছেন। এখন প্রচুর অনুশীলন করুন।</p>
+            
+            <div style="text-align:center;">
+                
+
+[Image of author]
+
+                <h3>মঞ্জুরুল হক</h3>
+                <p>প্রভাষক, অর্থনীতি</p>
+                <hr>
+                <p>📞 মোবাইল: ০১৭১৫২৪৭৫৮৮</p>
+                <p>💬 WhatsApp: 01715247588</p>
+                <p>📧 মেইল: monjurul.jusc@gmail.com</p>
+                <p>🌐 <a href="https://www.facebook.com/himel.hemu" target="_blank">ফেসবুক প্রোফাইল</a></p>
+            </div>
+            
+            <p style="text-align:center; margin-top:30px;">
+                শিখতে থাকুন, এগিয়ে যান!
+            </p>
+        `
+    },
+    {
+        title: "১. Parts of Speech পরিচিতি",
+        content: `
+            <h2>Parts of Speech কাকে বলে?</h2>
+            <p>বাক্যে ব্যবহৃত প্রতিটি অর্থবোধক শব্দকে একেকটি Parts of Speech বা 'পদ' বলে।</p>
+            <p>সহজ কথায়, একটি বাক্যের বিভিন্ন অংশই হলো Parts of Speech.</p>
+            
+            
+
+[Image of parts_of_speech_tree]
+
+
+            <div class="rule-box">
+                <strong>প্রধান ৮ প্রকার:</strong>
+                <ol>
+                    <li>Noun (বিশেষ্য)</li>
+                    <li>Pronoun (সর্বনাম)</li>
+                    <li>Adjective (নাম বিশেষণ)</li>
+                    <li>Verb (ক্রিয়া)</li>
+                    <li>Adverb (ক্রিয়া বিশেষণ)</li>
+                    <li>Preposition (পদান্বয়ী অব্যয়)</li>
+                    <li>Conjunction (সংযোজক অব্যয়)</li>
+                    <li>Interjection (আবেগসূচক অব্যয়)</li>
+                </ol>
+            </div>
+        `
+    },
+    {
+        title: "২. Noun (বিশেষ্য) - বিস্তারিত",
+        content: `
+            <h2>Noun কাকে বলে?</h2>
+            <p>যেকোনো কিছুর নামকেই Noun বলে। এই পৃথিবীতে যা কিছু দেখা যায় বা অনুভব করা যায় এবং যার নাম আছে, তাই Noun।</p>
+            
+            <div class="example-box">
+                <ul>
+                    <li><strong>ব্যক্তির নাম:</strong> Rahim, Karim, John.</li>
+                    <li><strong>বস্তুর নাম:</strong> Pen, Book, Table.</li>
+                    <li><strong>জায়গার নাম:</strong> Dhaka, London.</li>
+                    <li><strong>গুণের নাম:</strong> Kindness, Honesty.</li>
+                </ul>
+            </div>
+            
+        `
+    },
+    {
+        title: "৩. Noun এর প্রকারভেদ (Classification)",
+        content: `
+            <h2>Noun প্রধানত ৫ প্রকার:</h2>
+            <p>কংক্রিট বা ইন্দ্রিয়গ্রাহ্য এবং অ্যাবস্ট্রাক্ট বা গুণবাচক দিক থেকে Noun কে ভাগ করা হয়।</p>
+            
+            <ul>
+                <li>1. Proper Noun (নামবাচক বিশেষ্য)</li>
+                <li>2. Common Noun (জাতিবাচক বিশেষ্য)</li>
+                <li>3. Collective Noun (সমষ্টিবাচক বিশেষ্য)</li>
+                <li>4. Material Noun (বস্তুবাচক বিশেষ্য)</li>
+                <li>5. Abstract Noun (গুণবাচক বিশেষ্য)</li>
+            </ul>
+            
+        `
+    },
+    {
+        title: "৪. Proper Noun (নির্দিষ্ট নাম)",
+        content: `
+            <h2>Proper Noun কী?</h2>
+            <p>যে Noun দ্বারা কোনো নির্দিষ্ট ব্যক্তি, বস্তু বা স্থানের নাম বোঝায়।</p>
+            
+            <div class="rule-box">
+                <strong>নিয়ম:</strong> Proper Noun এর প্রথম অক্ষর সর্বদা Capital Letter (বড় হাতের) হয়।
+            </div>
+
+            <div class="example-box">
+                <ul>
+                    <li><strong>Dhaka</strong> is a big city. (ঢাকা একটি নির্দিষ্ট শহরের নাম)</li>
+                    <li><strong>The Padma</strong> is a big river. (পদ্মা একটি নির্দিষ্ট নদীর নাম)</li>
+                    <li><strong>Rahim</strong> is a good boy.</li>
+                </ul>
+            </div>
+        `
+    },
+    {
+        title: "৫. Common Noun (সাধারণ নাম)",
+        content: `
+            <h2>Common Noun কী?</h2>
+            <p>যে Noun দ্বারা কোনো নির্দিষ্ট ব্যক্তি বা বস্তুকে না বুঝিয়ে সেই জাতীয় সকলকে বোঝায়।</p>
+            
+            <table border="1">
+                <tr><th>Proper Noun</th><th>Common Noun</th></tr>
+                <tr><td>Rahim (একজন নির্দিষ্ট ব্যক্তি)</td><td>Man (সমস্ত মানুষ জাতি)</td></tr>
+                <tr><td>Padma (একটি নদী)</td><td>River (সকল নদী)</td></tr>
+                <tr><td>Dhaka</td><td>City</td></tr>
+            </table>
+            
+        `
+    },
+    {
+        title: "৬. Collective Noun (সমষ্টি)",
+        content: `
+            <h2>Collective Noun কী?</h2>
+            <p>যে শব্দ দ্বারা সমজাতীয় কতগুলো ব্যক্তি বা বস্তুকে পৃথকভাবে না বুঝিয়ে তাদের সমষ্টি বা দলকে বোঝায়।</p>
+            
+            <div class="example-box">
+                <ul>
+                    <li><strong>Army:</strong> সৈন্যদের সমষ্টি।</li>
+                    <li><strong>Class:</strong> ছাত্রদের সমষ্টি।</li>
+                    <li><strong>Team:</strong> খেলোয়াড়দের সমষ্টি।</li>
+                    <li><strong>Family:</strong> সদস্যদের সমষ্টি।</li>
+                </ul>
+            </div>
+            <p>বাক্য: The <strong>Team</strong> is playing well.</p>
+        `
+    },
+    {
+        title: "৭. Material Noun (বস্তু)",
+        content: `
+            <h2>Material Noun কী?</h2>
+            <p>যে সব দ্রব্য গণনা করা যায় না কিন্তু ওজন বা পরিমাপ করা যায়।</p>
+            
+            <div class="example-box">
+                <ul>
+                    <li>Water (পানি) - গোনা যায় না।</li>
+                    <li>Gold (স্বর্ণ) - ওজন করা হয়।</li>
+                    <li>Rice (চাল), Milk (দুধ), Iron (লোহা)।</li>
+                </ul>
+            </div>
+            <p class="note-box">Material Noun এর আগে সাধারণত Article (a, an, the) বসে না।</p>
+        `
+    },
+    {
+        title: "৮. Abstract Noun (গুণবাচক)",
+        content: `
+            <h2>Abstract Noun কী?</h2>
+            <p>যে Noun দ্বারা কোনো ব্যক্তি বা বস্তুর দোষ, গুণ, অবস্থা বা কাজের নাম বোঝায়। এগুলো ধরা বা ছোঁয়া যায় না, শুধু অনুভব করা যায়।</p>
+            
+            <div class="example-box">
+                <ul>
+                    <li><strong>Kindness</strong> (দয়া)</li>
+                    <li><strong>Honesty</strong> (সততা)</li>
+                    <li><strong>Happiness</strong> (সুখ)</li>
+                    <li><strong>Freedom</strong> (স্বাধীনতা)</li>
+                </ul>
+            </div>
+        `
+    },
+    {
+        title: "৯. Countable & Uncountable Noun",
+        content: `
+            <h2>গণনার ভিত্তিতে Noun ২ প্রকার</h2>
+            
+            <h3>1. Countable Noun:</h3>
+            <p>যা গণনা করা যায়। যেমন: Pen, Book, Boy, Star.</p>
+            
+            <h3>2. Uncountable Noun:</h3>
+            <p>যা গণনা করা যায় না। যেমন: Water, Oil, Sugar, Honesty, Money (টাকা গোনা যায় কিন্তু Money শব্দটি Uncountable).</p>
+            
+            
+        `
+    },
+    {
+        title: "১০. Pronoun (সর্বনাম) - বিস্তারিত",
+        content: `
+            <h2>Pronoun কাকে বলে?</h2>
+            <p>Pro অর্থ 'পরিবর্তে' আর Noun অর্থ 'বিশেষ্য'। অর্থাৎ Noun এর পরিবর্তে যে শব্দ বসে তাকে Pronoun বলে।</p>
+            
+            <div class="example-box">
+                <p><strong>Karim</strong> is a student. <strong>He</strong> goes to school.</p>
+                <p>এখানে 'Karim' হলো Noun এবং 'He' হলো Pronoun.</p>
+            </div>
+            
+            <h3>Pronoun ৮ প্রকার:</h3>
+            <p>Personal, Demonstrative, Interrogative, Relative, Indefinite, Distributive, Reflexive, Reciprocal.</p>
+        `
+    },
+    {
+        title: "১১. Personal Pronoun (ব্যক্তিবাচক)",
+        content: `
+            <h2>Personal Pronoun</h2>
+            <p>কোনো ব্যক্তি বা বস্তুর পরিবর্তে যে Pronoun বসে।</p>
+            
+            <table border="1">
+                <tr><th>Subjective</th><th>Objective</th><th>Possessive</th></tr>
+                <tr><td>I (আমি)</td><td>Me (আমাকে)</td><td>My (আমার)</td></tr>
+                <tr><td>We (আমরা)</td><td>Us</td><td>Our</td></tr>
+                <tr><td>You (তুমি)</td><td>You</td><td>Your</td></tr>
+                <tr><td>He (সে)</td><td>Him</td><td>His</td></tr>
+                <tr><td>They (তারা)</td><td>Them</td><td>Their</td></tr>
+            </table>
+        `
+    },
+    {
+        title: "১২. Demonstrative & Interrogative Pronoun",
+        content: `
+            <h2>Demonstrative Pronoun (নির্দেশক)</h2>
+            <p>কাছের বা দূরের কোনো কিছু নির্দেশ করতে ব্যবহৃত হয়।</p>
+            <ul>
+                <li><strong>This</strong> is my pen. (কাছে)</li>
+                <li><strong>That</strong> is your house. (দূরে)</li>
+            </ul>
+
+            <h2>Interrogative Pronoun (প্রশ্নবোধক)</h2>
+            <p>প্রশ্ন করার জন্য ব্যবহৃত হয়।</p>
+            <ul>
+                <li><strong>Who</strong> are you?</li>
+                <li><strong>What</strong> do you want?</li>
+            </ul>
+        `
+    },
+    {
+        title: "১৩. Adjective (দোষ-গুণ) - বিস্তারিত",
+        content: `
+            <h2>Adjective কাকে বলে?</h2>
+            <p>যে শব্দ Noun বা Pronoun এর দোষ, গুণ, অবস্থা, সংখ্যা বা পরিমাণ প্রকাশ করে।</p>
+            
+            <div class="example-box">
+                <ul>
+                    <li><strong>গুণ:</strong> Good, Bad, Beautiful.</li>
+                    <li><strong>অবস্থা:</strong> Rich, Poor, Ill.</li>
+                    <li><strong>সংখ্যা:</strong> One, Two, Many.</li>
+                    <li><strong>পরিমাণ:</strong> Much, Little.</li>
+                </ul>
+            </div>
+            
+        `
+    },
+    {
+        title: "১৪. Adjective এর প্রকারভেদ",
+        content: `
+            <h2>প্রধান ৪ প্রকার Adjective:</h2>
+            <ol>
+                <li><strong>Adjective of Quality:</strong> গুণ বোঝায় (Nice, Good).</li>
+                <li><strong>Adjective of Quantity:</strong> পরিমাণ বোঝায় (Much, Some).</li>
+                <li><strong>Adjective of Number:</strong> সংখ্যা বোঝায় (Five, First).</li>
+                <li><strong>Pronominal Adjective:</strong> Pronoun যখন Adjective এর কাজ করে (This, My).</li>
+            </ol>
+        `
+    },
+    {
+        title: "১৫. Degrees of Comparison",
+        content: `
+            <h2>Degree ৩ প্রকার</h2>
+            <p>Adjective এর তুলনাকে Degree বলে।</p>
+            
+            <table border="1">
+                <tr><th>Positive</th><th>Comparative</th><th>Superlative</th></tr>
+                <tr><td>Good (ভালো)</td><td>Better (আরও ভালো)</td><td>Best (সবচেয়ে ভালো)</td></tr>
+                <tr><td>Big</td><td>Bigger</td><td>Biggest</td></tr>
+                <tr><td>Beautiful</td><td>More Beautiful</td><td>Most Beautiful</td></tr>
+            </table>
+        `
+    },
+    {
+        title: "১৬. Verb (ক্রিয়া) - বাক্যের প্রাণ",
+        content: `
+            <h2>Verb কাকে বলে?</h2>
+            <p>যে শব্দ দ্বারা কোনো কিছু করা, হওয়া বা থাকা বোঝায় তাকে Verb বলে। Verb ছাড়া বাক্য গঠিত হতে পারে না।</p>
+            
+            <div class="example-box">
+                <p>I <strong>play</strong> football. (কাজ করা)</p>
+                <p>He <strong>is</strong> a doctor. (হওয়া)</p>
+                <p>I <strong>have</strong> a pen. (থাকা)</p>
+            </div>
+            
+        `
+    },
+    {
+        title: "১৭. Finite & Non-finite Verb",
+        content: `
+            <h2>1. Finite Verb (সমাপিকা ক্রিয়া)</h2>
+            <p>যে Verb দ্বারা বাক্যের অর্থ সম্পূর্ণ হয় এবং Subject ও Tense অনুযায়ী রূপ পরিবর্তন করে।</p>
+            <p>উদাহরণ: I <strong>go</strong> to school.</p>
+
+            <h2>2. Non-finite Verb (অসমাপিকা ক্রিয়া)</h2>
+            <p>যে Verb দ্বারা বাক্যের অর্থ সম্পূর্ণ হয় না।</p>
+            <p>উদাহরণ: I like to <strong>play</strong>. (খেলা করতে - কাজ শেষ হয়নি)</p>
+        `
+    },
+    {
+        title: "১৮. Transitive & Intransitive Verb",
+        content: `
+            <h2>1. Transitive Verb (সকর্মক ক্রিয়া)</h2>
+            <p>যে Verb এর Object বা কর্ম থাকে। (কি বা কাকে দিয়ে প্রশ্ন করলে উত্তর পাওয়া যায়)</p>
+            <p>উদাহরণ: He reads a <strong>book</strong>. (সে কি পড়ে? বই)</p>
+
+            <h2>2. Intransitive Verb (অকর্মক ক্রিয়া)</h2>
+            <p>যে Verb এর কোনো Object থাকে না।</p>
+            <p>উদাহরণ: He sleeps. (সে ঘুমায় - এখানে কোনো অবজেক্ট নেই)</p>
+        `
+    },
+    {
+        title: "১৯. Auxiliary Verb (সাহায্যকারী ক্রিয়া)",
+        content: `
+            <h2>Auxiliary বা Helping Verb</h2>
+            <p>যে Verb মূল Verb কে Tense বা Mood গঠনে সাহায্য করে।</p>
+            
+            <div class="rule-box">
+                <strong>Principal Auxiliaries:</strong> Am, is, are, was, were, have, has, had, do, does, did.<br>
+                <strong>Modal Auxiliaries:</strong> Can, could, may, might, shall, should, will, would, must.
+            </div>
+            
+            <p>Example: I <strong>am</strong> playing. (এখানে 'am' সাহায্য করছে)</p>
+        `
+    },
+    {
+        title: "২০. Adverb (ক্রিয়া বিশেষণ)",
+        content: `
+            <h2>Adverb কাকে বলে?</h2>
+            <p>যে শব্দ Verb, Adjective বা অন্য কোনো Adverb কে মডিফাই করে (অর্থাৎ কেমন, কোথায়, কখন ইত্যাদি বোঝায়)।</p>
+            
+            <div class="example-box">
+                <p><strong>Slowly:</strong> He walks slowly. (সে ধীরে হাঁটে - কেমনভাবে?)</p>
+                <p><strong>Very:</strong> She is very beautiful. (সে খুব সুন্দর - কতটা?)</p>
+                <p><strong>Now:</strong> He will come now. (সে এখন আসবে - কখন?)</p>
+            </div>
+            
+        `
+    },
+    {
+        title: "২১. Preposition (পদান্বয়ী অব্যয়)",
+        content: `
+            <h2>Preposition এর কাজ কী?</h2>
+            <p>Pre (পূর্বে) + Position (অবস্থান)। যে শব্দ Noun বা Pronoun এর আগে বসে বাক্যের অন্য শব্দের সাথে সম্পর্ক স্থাপন করে।</p>
+            
+            <div class="example-box">
+                <p>The book is <strong>on</strong> the table.</p>
+                <p>The cat is <strong>under</strong> the chair.</p>
+                <p>He is going <strong>to</strong> school.</p>
+            </div>
+            
+        `
+    },
+    {
+        title: "২২. কিছু গুরুত্বপূর্ণ Preposition",
+        content: `
+            <h2>ব্যবহার বিধি:</h2>
+            <ul>
+                <li><strong>In:</strong> বড় স্থানের আগে বা কোনো কিছুর ভেতরে বোঝালে। (In Dhaka, In the box)</li>
+                <li><strong>At:</strong> ছোট স্থানের আগে। (At Mirpur)</li>
+                <li><strong>On:</strong> কোনো কিছুর ওপর ছুঁয়ে থাকলে। (On the table)</li>
+                <li><strong>By:</strong> পাশে বা দ্বারা। (Sat by me)</li>
+                <li><strong>Between:</strong> দুইয়ের মধ্যে। (Between two boys)</li>
+                <li><strong>Among:</strong> অনেকের মধ্যে। (Among the students)</li>
+            </ul>
+        `
+    },
+    {
+        title: "২৩. Conjunction (সংযোজক)",
+        content: `
+            <h2>Conjunction কাকে বলে?</h2>
+            <p>যে শব্দ দুটি শব্দ বা বাক্যকে যুক্ত করে।</p>
+            
+            <div class="rule-box">
+                <strong>Common Conjunctions:</strong> And, But, Or, Because, So.
+            </div>
+            
+            <div class="example-box">
+                <p>Rahim <strong>and</strong> Karim are brothers.</p>
+                <p>He is poor <strong>but</strong> honest.</p>
+                <p>Do <strong>or</strong> die.</p>
+            </div>
+        `
+    },
+    {
+        title: "২৪. Interjection (আবেগসূচক)",
+        content: `
+            <h2>Interjection কী?</h2>
+            <p>যে শব্দ দ্বারা মনের আকস্মিক আবেগ (সুখ, দুঃখ, বিস্ময়) প্রকাশ পায়।</p>
+            <p>এর পরে সাধারণত বিস্ময়সূচক চিহ্ন (!) বসে।</p>
+            
+            <div class="example-box">
+                <ul>
+                    <li><strong>Hurrah!</strong> We have won the game. (আনন্দ)</li>
+                    <li><strong>Alas!</strong> I am undone. (দুঃখ)</li>
+                    <li><strong>Wow!</strong> What a beautiful bird. (বিস্ময়)</li>
+                    <li><strong>Hush!</strong> The baby is sleeping. (সতর্কতা)</li>
+                </ul>
+            </div>
+        `
+    },
+    {
+        title: "২৫. লেখক পরিচিতি ও সমাপ্তি",
+        content: `
+            <h2>Parts of Speech এর কোর্স সমাপ্তি</h2>
+            <p>অভিনন্দন! আপনি ইংরেজি গ্রামারের সবচেয়ে গুরুত্বপূর্ণ অংশটি শেষ করেছেন। নিয়মিত অনুশীলন করলে আপনি এতে আরও দক্ষ হবেন।</p>
+            
+            <div style="text-align:center; margin-top:20px;">
+                
+
+[Image of author]
+
+                <h3>মঞ্জুরুল হক</h3>
+                <p>প্রভাষক, অর্থনীতি</p>
+                <hr>
+                <p>📞 মোবাইল: ০১৭১৫২৪৭৫৮৮</p>
+                <p>💬 WhatsApp: 01715247588</p>
+                <p>📧 মেইল: monjurul.jusc@gmail.com</p>
+                <p>🌐 <a href="https://www.facebook.com/himel.hemu" target="_blank">ফেসবুক প্রোফাইল</a></p>
+            </div>
+            
+            <p style="text-align:center; margin-top:30px; color:#555;">
+                শিখতে থাকুন, এগিয়ে যান!
+            </p>
+        `
+    },
+    {
+        title: "১. Alphabet (বর্ণমালা)",
+        content: `
+            <h2>Alphabet বা বর্ণমালা কাকে বলে?</h2>
+            <p>ইংরেজিতে A থেকে Z পর্যন্ত মোট ২৬টি বর্ণ আছে। এই সবগুলোকে একসাথে Alphabet বা বর্ণমালা বলে।</p>
+            
+            
+
+[Image of alphabet_chart]
+
+
+            <div class="rule-box">
+                <strong>📝 দুই ধরণের বর্ণ আছে:</strong>
+                <ul>
+                    <li><strong>Vowel (স্বরবর্ণ):</strong> A, E, I, O, U (মোট ৫টি)</li>
+                    <li><strong>Consonant (ব্যঞ্জনবর্ণ):</strong> বাকি ২১টি (B, C, D...)</li>
+                </ul>
+            </div>
+            
+            <p><strong>Example:</strong><br>
+            Apple (অ্যাপল) - এখানে 'A' এবং 'e' হলো Vowel.</p>
+        `
+    },
+    {
+        title: "২. Word (শব্দ)",
+        content: `
+            <h2>Word বা শব্দ কী?</h2>
+            <p>কতগুলো Letter বা বর্ণ পাশাপাশি বসে যদি কোনো অর্থ প্রকাশ করে, তবে তাকে Word বলে।</p>
+            
+            <div class="example-box">
+                <p><strong>সঠিক:</strong> Pen (কলম) -> এটি একটি Word.</p>
+                <p><strong>ভুল:</strong> Epn -> এর কোনো অর্থ নেই, তাই এটি Word নয়।</p>
+            </div>
+            
+            
+        `
+    },
+    {
+        title: "৩. Sentence (বাক্য)",
+        content: `
+            <h2>Sentence বা বাক্য</h2>
+            <p>কতগুলো শব্দ পাশাপাশি বসে মনের ভাব প্রকাশ করলে তাকে Sentence বলে।</p>
+            
+            <div class="rule-box">
+                <p>গঠন: <strong>Subject + Verb + Object</strong></p>
+            </div>
+            
+            <div class="example-box">
+                <p>🇺🇸 I eat rice.<br>🇧🇩 আমি ভাত খাই।</p>
+                <p>🇺🇸 She plays football.<br>🇧🇩 সে ফুটবল খেলে।</p>
+            </div>
+        `
+    },
+    {
+        title: "৪. Parts of Speech (পদ প্রকরণ)",
+        content: `
+            <h2>Parts of Speech পরিচিতি</h2>
+            <p>Sentence এ ব্যবহৃত প্রতিটি শব্দকে এক একটি Parts of Speech বলে। এটি ৮ প্রকার।</p>
+            
+            
+
+[Image of parts_of_speech_tree]
+
+
+            <ul>
+                <li>1. Noun (বিশেষ্য)</li>
+                <li>2. Pronoun (সর্বনাম)</li>
+                <li>3. Adjective (নাম বিশেষণ)</li>
+                <li>4. Verb (ক্রিয়া)</li>
+                <li>5. Adverb (ক্রিয়া বিশেষণ)</li>
+                <li>6. Preposition (পদান্বয়ী অব্যয়)</li>
+                <li>7. Conjunction (সংযোজক অব্যয়)</li>
+                <li>8. Interjection (আবেগসূচক অব্যয়)</li>
+            </ul>
+        `
+    },
+    {
+        title: "৫. Noun (বিশেষ্য)",
+        content: `
+            <h2>Noun কাকে বলে?</h2>
+            <p>কোনো কিছুর নামকেই Noun বলে। সেটা হতে পারে ব্যক্তির নাম, জায়গার নাম বা বস্তুর নাম।</p>
+            
+            <div class="example-box">
+                <ul>
+                    <li><strong>নাম:</strong> Rahim, Karim</li>
+                    <li><strong>জায়গা:</strong> Dhaka, London</li>
+                    <li><strong>বস্তু:</strong> Chair, Table, Pen</li>
+                </ul>
+            </div>
+            
+        `
+    },
+    {
+        title: "৬. Pronoun (সর্বনাম)",
+        content: `
+            <h2>Pronoun বা সর্বনাম</h2>
+            <p>Noun এর পরিবর্তে যে শব্দ বসে তাকে Pronoun বলে।</p>
+            
+            <div class="example-box">
+                <p>Rahim is a good boy. <strong>He</strong> goes to school.</p>
+                <p>এখানে 'Rahim' এর বদলে 'He' বসেছে। তাই He হলো Pronoun.</p>
+            </div>
+            
+            <p><strong>Common Pronouns:</strong> I, We, You, He, She, They, It.</p>
+        `
+    },
+    {
+        title: "৭. Adjective (দোষ-গুণ)",
+        content: `
+            <h2>Adjective কাকে বলে?</h2>
+            <p>যে শব্দ দিয়ে Noun বা Pronoun এর দোষ, গুণ, অবস্থা, সংখ্যা বা পরিমাণ বোঝায়।</p>
+            
+            <div class="example-box">
+                <ul>
+                    <li>Good (ভালো) - He is a <strong>good</strong> boy.</li>
+                    <li>Red (লাল) - It is a <strong>red</strong> flower.</li>
+                    <li>Fat (মোটা) - The cat is <strong>fat</strong>.</li>
+                </ul>
+            </div>
+        `
+    },
+    {
+        title: "৮. Verb (ক্রিয়া)",
+        content: `
+            <h2>Verb বা কাজ</h2>
+            <p>যে শব্দ দিয়ে কোনো কাজ করা বোঝায় তাকে Verb বলে। ইংলিশ গ্রামারে Verb কে বাক্যের প্রাণ বলা হয়।</p>
+            
+            <div class="example-box">
+                <ul>
+                    <li>Play (খেলা করা)</li>
+                    <li>Eat (খাওয়া)</li>
+                    <li>Read (পড়া)</li>
+                    <li>Sleep ( ঘুমানো)</li>
+                </ul>
+            </div>
+            
+
+[Image of action_verbs]
+
+        `
+    },
+    {
+        title: "৯. Adverb (ক্রিয়া বিশেষণ)",
+        content: `
+            <h2>Adverb কী?</h2>
+            <p>যে শব্দ Verb কে মডিফাই করে, অর্থাৎ কাজটি 'কেমনভাবে' বা 'কখন' হচ্ছে তা বলে দেয়।</p>
+            
+            <div class="example-box">
+                <p>He runs <strong>slowly</strong>. (সে ধীরে দৌড়ায়)</p>
+                <p>She sings <strong>sweetly</strong>. (সে মিষ্টি করে গায়)</p>
+            </div>
+            <p>টিপস: বেশিরভাগ Adverb এর শেষে 'ly' থাকে।</p>
+        `
+    },
+    {
+        title: "১০. Preposition",
+        content: `
+            <h2>Preposition (অবস্থান)</h2>
+            <p>Pre অর্থ পূর্বে, Position অর্থ অবস্থান। যে শব্দ Noun বা Pronoun এর আগে বসে তার অবস্থান নির্দেশ করে।</p>
+            
+            
+
+            <div class="example-box">
+                <ul>
+                    <li><strong>On:</strong> উপরে (ছুঁয়ে থাকলে) - The pen is <strong>on</strong> the table.</li>
+                    <li><strong>In:</strong> ভেতরে - The fish is <strong>in</strong> the water.</li>
+                    <li><strong>Under:</strong> নিচে - The cat is <strong>under</strong> the chair.</li>
+                </ul>
+            </div>
+        `
+    },
+    {
+        title: "১১. Number (বচন)",
+        content: `
+            <h2>Number বা বচন</h2>
+            <p>যা দিয়ে কোনো কিছুর সংখ্যা বোঝায়। এটি দুই প্রকার:</p>
+            
+            <table border="1">
+                <tr>
+                    <th>Singular (একবচন)</th>
+                    <th>Plural (বহুবচন)</th>
+                </tr>
+                <tr>
+                    <td>Cat (একটি বিড়াল)</td>
+                    <td>Cats (অনেক বিড়াল)</td>
+                </tr>
+                <tr>
+                    <td>Box</td>
+                    <td>Boxes</td>
+                </tr>
+                <tr>
+                    <td>Man</td>
+                    <td>Men (ব্যতিক্রম)</td>
+                </tr>
+            </table>
+        `
+    },
+    {
+        title: "১২. Gender (লিঙ্গ)",
+        content: `
+            <h2>Gender বা লিঙ্গ</h2>
+            <ul>
+                <li><strong>Masculine (পুরুষ):</strong> Father, Brother, King.</li>
+                <li><strong>Feminine (নারী):</strong> Mother, Sister, Queen.</li>
+                <li><strong>Common (উভয়):</strong> Baby, Student, Friend.</li>
+                <li><strong>Neuter (ক্লীব):</strong> Chair, Table, Book.</li>
+            </ul>
+        `
+    },
+    {
+        title: "১৩. Person (পুরুষ)",
+        content: `
+            <h2>Person তিন প্রকার</h2>
+            <div class="rule-box">
+                <ol>
+                    <li><strong>1st Person (আমি/আমরা):</strong> I, We.</li>
+                    <li><strong>2nd Person (তুমি/তোমরা):</strong> You.</li>
+                    <li><strong>3rd Person (বাকি সব):</strong> He, She, They, Rahim, Karim.</li>
+                </ol>
+            </div>
+            <p class="note-box">Note: Present Indefinite Tense এ Subject যদি 3rd Person Singular হয়, তবে Verb এর সাথে s/es যুক্ত হয়।</p>
+        `
+    },
+    {
+        title: "১৪. Articles (A, An, The)",
+        content: `
+            <h2>Article ব্যবহারের নিয়ম</h2>
+            
+            <h3>A এবং An:</h3>
+            <ul>
+                <li>শব্দ Consonant দিয়ে শুরু হলে <strong>A</strong> বসে। (A cat, A dog)</li>
+                <li>শব্দ Vowel (a,e,i,o,u) দিয়ে শুরু হলে <strong>An</strong> বসে। (An apple, An egg)</li>
+            </ul>
+
+            <h3>The:</h3>
+            <p>নির্দিষ্ট করে কিছু বোঝালে বা পৃথিবীতে যা একটিই আছে তার আগে The বসে। (The sun, The Padma).</p>
+        `
+    },
+    {
+        title: "১৫. Tense (কাল) - পরিচিতি",
+        content: `
+            <h2>Tense বা কাল</h2>
+            <p>ক্রিয়া সম্পন্ন হওয়ার সময়কে Tense বলে। এটি প্রধানত ৩ প্রকার:</p>
+            <ol>
+                <li><strong>Present Tense:</strong> বর্তমান কাল (আমি খাই)।</li>
+                <li><strong>Past Tense:</strong> অতীত কাল (আমি খেয়েছিলাম)।</li>
+                <li><strong>Future Tense:</strong> ভবিষ্যৎ কাল (আমি খাব)।</li>
+            </ol>
+            
+        `
+    },
+    {
+        title: "১৬. Present Tense (বর্তমান কাল)",
+        content: `
+            <h2>Present Indefinite Tense</h2>
+            <p>বর্তমানে কোনো কাজ হয় বা অভ্যাসগত সত্য বোঝালে।</p>
+            <div class="rule-box">Structure: Subject + Verb(present form) + Object</div>
+            <p>Example: I go to school. (আমি স্কুলে যাই)</p>
+            
+            <h2>Present Continuous Tense</h2>
+            <p>বর্তমানে কোনো কাজ চলছে।</p>
+            <div class="rule-box">Structure: Sub + am/is/are + Verb(ing) + Object</div>
+            <p>Example: I am eating rice. (আমি ভাত খাচ্ছি)</p>
+        `
+    },
+    {
+        title: "১৭. Past Tense (অতীত কাল)",
+        content: `
+            <h2>Past Indefinite Tense</h2>
+            <p>অতীতে কোনো কাজ হয়েছিল।</p>
+            <div class="rule-box">Structure: Sub + Verb(past form) + Object</div>
+            <p>Example: I <strong>ate</strong> rice. (আমি ভাত খেয়েছিলাম)</p>
+        `
+    },
+    {
+        title: "১৮. Future Tense (ভবিষ্যৎ কাল)",
+        content: `
+            <h2>Future Indefinite Tense</h2>
+            <p>ভবিষ্যতে কোনো কাজ হবে।</p>
+            <div class="rule-box">Structure: Sub + shall/will + Verb(base form) + Object</div>
+            <p>Example: I <strong>will go</strong> to Dhaka. (আমি ঢাকা যাব)</p>
+        `
+    },
+    {
+        title: "১৯. Punctuation (বিরাম চিহ্ন)",
+        content: `
+            <h2>বিরাম চিহ্নের ব্যবহার</h2>
+            <ul>
+                <li><strong>Full Stop (.):</strong> বাক্য শেষ হলে। (He is good.)</li>
+                <li><strong>Comma (,):</strong> অল্প থামতে হলে। (Pen, pencil, and book.)</li>
+                <li><strong>Question Mark (?):</strong> প্রশ্ন করলে। (What is your name?)</li>
+                <li><strong>Exclamation Mark (!):</strong> আবেগ প্রকাশে। (Wow! What a bird!)</li>
+            </ul>
+        `
+    },
+    {
+        title: "২০. লেখক পরিচিতি",
+        content: `
+            <h2>ধন্যবাদান্তে</h2>
+            <div style="text-align:center;">
+                
+
+[Image of author]
+
+                <h3>মঞ্জুরুল হক</h3>
+                <p>প্রভাষক, অর্থনীতি</p>
+                <hr>
+                <p>📞 মোবাইল: ০১৭১৫২৪৭৫৮৮</p>
+                <p>💬 WhatsApp: 01715247588</p>
+                <p>📧 মেইল: monjurul.jusc@gmail.com</p>
+                <p>🌐 <a href="https://www.facebook.com/himel.hemu" target="_blank">ফেসবুক প্রোফাইল</a></p>
+            </div>
+            
+            <p style="text-align:center; margin-top:30px;">
+                এই অ্যাপটি ভালো লাগলে বন্ধুদের সাথে শেয়ার করুন!
+            </p>
+        `
+    },
+
+    
+    {
+        title: "১. Tense বা কাল পরিচিতি",
+        content: `
+            <h2>Tense কী এবং কেন শিখব?</h2>
+            <p>Tense শব্দের অর্থ হলো 'কাল' বা 'সময়'। ইংরেজি বাক্যে কোনো কাজ কখন হচ্ছে (এখন, আগে নাকি পরে) তা বোঝাতে Verb-এর যে পরিবর্তন হয়, তাকে Tense বলে।</p>
+            
+            <p>সহজ কথায়: <strong>Tense = Time of Action.</strong></p>
+            
+            
+
+            <div class="rule-box">
+                <h3>প্রধান ৩ প্রকার Tense:</h3>
+                <ul>
+                    <li><strong>1. Present Tense:</strong> বর্তমান কাল (আমি করি)।</li>
+                    <li><strong>2. Past Tense:</strong> অতীত কাল (আমি করেছিলাম)।</li>
+                    <li><strong>3. Future Tense:</strong> ভবিষ্যৎ কাল (আমি করব)।</li>
+                </ul>
+            </div>
+            <p>ইংরেজি ভাষায় কথা বলতে বা লিখতে গেলে Tense হলো মেরুদণ্ডের মতো। এটি ছাড়া বাক্য গঠন অসম্ভব।</p>
+        `
+    },
+    {
+        title: "২. Tense এর প্রকারভেদ (Chart)",
+        content: `
+            <h2>এক নজরে ১২ প্রকার Tense</h2>
+            <p>প্রতিটি প্রধান Tense-কে আবার ৪ ভাগে ভাগ করা হয়েছে। অর্থাৎ মোট ৩ x ৪ = ১২টি Tense.</p>
+
+            <table border="1">
+                <tr>
+                    <th>Type</th>
+                    <th>Present</th>
+                    <th>Past</th>
+                    <th>Future</th>
+                </tr>
+                <tr>
+                    <td><strong>Indefinite</strong><br>(সাধারণ)</td>
+                    <td>করি</td>
+                    <td>করেছিলাম</td>
+                    <td>করব</td>
+                </tr>
+                <tr>
+                    <td><strong>Continuous</strong><br>(চলমান)</td>
+                    <td>করছি</td>
+                    <td>করছিলাম</td>
+                    <td>করতে থাকব</td>
+                </tr>
+                <tr>
+                    <td><strong>Perfect</strong><br>(পুরাঘটিত)</td>
+                    <td>করেছি</td>
+                    <td>করেছিলাম (আগে)</td>
+                    <td>করে থাকব</td>
+                </tr>
+                <tr>
+                    <td><strong>Perfect Cont.</strong><br>(সময়ের উল্লেখসহ চলমান)</td>
+                    <td>সকাল থেকে করছি</td>
+                    <td>সকাল থেকে করছিলাম</td>
+                    <td>সকাল থেকে করতে থাকব</td>
+                </tr>
+            </table>
+            
+            
+        `
+    },
+    {
+        title: "৩. Present Indefinite Tense (বিস্তারিত)",
+        content: `
+            <h2>Present Indefinite Tense</h2>
+            <p>বর্তমানে কোনো কাজ হয়, অভ্যাসগত সত্য বা চিরন্তন সত্য বোঝালে এই Tense হয়।</p>
+            
+            <div class="rule-box">
+                <strong>গঠন (Structure):</strong><br>
+                Subject + Verb (Present Form) + Object
+            </div>
+
+            <h3>Examples:</h3>
+            <ul>
+                <li>আমি ভাত খাই - I eat rice.</li>
+                <li>সে স্কুলে যায় - He goes to school.</li>
+                <li>সূর্য পূর্ব দিকে ওঠে - The sun rises in the east.</li>
+            </ul>
+
+            <div class="note-box">
+                <strong>⚠️ জরুরি নিয়ম:</strong><br>
+                Subject যদি 3rd Person Singular (He, She, It, Rahim) হয়, তবে Verb এর শেষে 's' বা 'es' যোগ করতে হয়।
+                <br>যেমন: He <strong>eats</strong> rice.
+            </div>
+            
+            
+
+[Image of present_indefinite]
+
+        `
+    },
+    {
+        title: "৪. Present Continuous Tense",
+        content: `
+            <h2>Present Continuous Tense</h2>
+            <p>বর্তমানে কোনো কাজ চলছে বা হচ্ছে বোঝালে। (বাংলায় ক্রিয়ার শেষে: চ্ছ, চ্ছি, চ্ছে থাকে)</p>
+
+            <div class="rule-box">
+                <strong>গঠন:</strong><br>
+                Sub + am / is / are + Verb(ing) + Object
+            </div>
+
+            <h3>ব্যবহারবিধি:</h3>
+            <ul>
+                <li><strong>I am:</strong> I am playing.</li>
+                <li><strong>He/She is:</strong> He is reading.</li>
+                <li><strong>You/We/They are:</strong> They are running.</li>
+            </ul>
+
+            <div class="example-box">
+                <p>আমি এখন লিখছি - I am writing now.</p>
+                <p>মা রান্না করছে - Mother is cooking.</p>
+            </div>
+        `
+    },
+    {
+        title: "৫. Present Perfect Tense",
+        content: `
+            <h2>Present Perfect Tense</h2>
+            <p>কোনো কাজ এইমাত্র শেষ হয়েছে, কিন্তু তার ফল এখনো বর্তমান আছে। (বাংলায়: ছি, ছ, ছে, ছেন)</p>
+
+            <div class="rule-box">
+                <strong>গঠন:</strong><br>
+                Sub + have / has + Verb(Past Participle/V3) + Object
+            </div>
+
+            <h3>Examples:</h3>
+            <ul>
+                <li>আমি ভাত খেয়েছি - I <strong>have eaten</strong> rice.</li>
+                <li>সে গ্লাসটি ভেঙেছে - He <strong>has broken</strong> the glass.</li>
+            </ul>
+
+            <div class="note-box">
+                <strong>মনে রাখবেন:</strong> Just, just now, already, yet, ever, lately থাকলে এই Tense হয়।
+            </div>
+        `
+    },
+    {
+        title: "৬. Present Perfect Continuous",
+        content: `
+            <h2>Present Perfect Continuous Tense</h2>
+            <p>কোনো কাজ পূর্বে শুরু হয়ে বর্তমানেও চলছে এবং সময়ের উল্লেখ আছে।</p>
+
+            <div class="rule-box">
+                <strong>গঠন:</strong><br>
+                Sub + have been / has been + Verb(ing) + Since/For + Time
+            </div>
+
+            <h3>Since vs For:</h3>
+            <ul>
+                <li><strong>Since:</strong> নির্দিষ্ট সময় (Point of time) - Since morning, Since Sunday.</li>
+                <li><strong>For:</strong> সময়ের ব্যাপ্তি (Period of time) - For 2 hours, For 5 days.</li>
+            </ul>
+
+            <div class="example-box">
+                <p>সকাল থেকে বৃষ্টি হচ্ছে - It has been raining <strong>since</strong> morning.</p>
+                <p>সে দুই ঘণ্টা ধরে পড়ছে - He has been reading <strong>for</strong> 2 hours.</p>
+            </div>
+            
+        `
+    },
+    {
+        title: "৭. Past Indefinite Tense",
+        content: `
+            <h2>Past Indefinite Tense</h2>
+            <p>অতীতে কোনো কাজ শেষ হয়েছিল। (বাংলায়: ল, লাম, লে, লেন)</p>
+
+            <div class="rule-box">
+                <strong>গঠন:</strong><br>
+                Sub + Verb (Past Form/V2) + Object
+            </div>
+
+            <h3>Examples:</h3>
+            <ul>
+                <li>আমি স্কুলে গিয়েছিলাম - I <strong>went</strong> to school.</li>
+                <li>সে বল খেলেছিল - He <strong>played</strong> football.</li>
+                <li>তারা কাজটি করেছিল - They <strong>did</strong> the work.</li>
+            </ul>
+
+            <div class="note-box">
+                Note: Yesterday, ago, long since, last night থাকলে সর্বদা Past Indefinite হয়।
+            </div>
+        `
+    },
+    {
+        title: "৮. Past Continuous Tense",
+        content: `
+            <h2>Past Continuous Tense</h2>
+            <p>অতীতে কোনো কাজ কিছুক্ষণ ধরে চলছিল। (বাংলায়: ছিলাম, ছিল, ছিলে)</p>
+
+            <div class="rule-box">
+                <strong>গঠন:</strong><br>
+                Sub + was / were + Verb(ing) + Object
+            </div>
+
+            <h3>ব্যবহারবিধি:</h3>
+            <ul>
+                <li><strong>Was:</strong> I, He, She, It.</li>
+                <li><strong>Were:</strong> We, You, They.</li>
+            </ul>
+
+            <div class="example-box">
+                <p>সে ঘুমাচ্ছিল - He was sleeping.</p>
+                <p>আমরা টিভি দেখছিলাম - We were watching TV.</p>
+            </div>
+        `
+    },
+    {
+        title: "৯. Past Perfect Tense (খুব গুরুত্বপূর্ণ)",
+        content: `
+            <h2>Past Perfect Tense</h2>
+            <p>অতীতে দুটি কাজ সম্পন্ন হলে, যেটি <strong>আগে</strong> ঘটেছিল সেটি Past Perfect এবং যেটি <strong>পরে</strong> ঘটেছিল সেটি Past Indefinite.</p>
+
+            <div class="rule-box">
+                <strong>গঠন:</strong><br>
+                Sub + had + Verb(V3) + Object
+            </div>
+
+            <h3>ডাক্তার আসার আগে...</h3>
+            <p>এই বিখ্যাত উদাহরণটি দেখুন:</p>
+            <ul>
+                <li>ডাক্তার আসার <strong>পূর্বে</strong> রোগীটি মারা গেল।<br>
+                The patient <strong>had died</strong> before the doctor came.</li>
+            </ul>
+
+            <div class="note-box">
+                <strong>সহজ সূত্র:</strong><br>
+                Before এর আগে Had বসে।<br>
+                After এর পরে Had বসে।
+            </div>
+            
+        `
+    },
+    {
+        title: "১০. Past Perfect Continuous",
+        content: `
+            <h2>Past Perfect Continuous Tense</h2>
+            <p>অতীতে কোনো কাজ দীর্ঘ সময় ধরে চলছিল।</p>
+
+            <div class="rule-box">
+                <strong>গঠন:</strong><br>
+                Sub + had been + Verb(ing) + Since/For + Time
+            </div>
+
+            <div class="example-box">
+                <p>সে এক ঘণ্টা ধরে অপেক্ষা করছিল - He <strong>had been waiting</strong> for an hour.</p>
+            </div>
+        `
+    },
+    {
+        title: "১১. Future Indefinite Tense",
+        content: `
+            <h2>Future Indefinite Tense</h2>
+            <p>ভবিষ্যতে কোনো কাজ হবে। (বাংলায়: ব, বে, বেন)</p>
+
+            <div class="rule-box">
+                <strong>গঠন:</strong><br>
+                Sub + shall / will + Verb(V1) + Object
+            </div>
+
+            <h3>Examples:</h3>
+            <ul>
+                <li>আমি ঢাকা যাব - I <strong>will go</strong> to Dhaka.</li>
+                <li>সে কাজটি করবে - He <strong>will do</strong> the work.</li>
+            </ul>
+            <p>Note: আধুনিক ইংরেজিতে সব জায়গায় 'will' ব্যবহার করা যায়।</p>
+        `
+    },
+    {
+        title: "১২. Future Continuous Tense",
+        content: `
+            <h2>Future Continuous Tense</h2>
+            <p>ভবিষ্যতে কোনো কাজ চলতে থাকবে। (বাংলায়: তে থাকব, তে থাকবে)</p>
+
+            <div class="rule-box">
+                <strong>গঠন:</strong><br>
+                Sub + will be + Verb(ing) + Object
+            </div>
+
+            <div class="example-box">
+                <p>আমি বই পড়তে থাকব - I <strong>will be reading</strong> the book.</p>
+                <p>সে অপেক্ষা করতে থাকবে - He <strong>will be waiting</strong>.</p>
+            </div>
+        `
+    },
+    {
+        title: "১৩. Future Perfect Tense",
+        content: `
+            <h2>Future Perfect Tense</h2>
+            <p>ভবিষ্যতে নির্দিষ্ট সময়ের মধ্যে কোনো কাজ হয়ে থাকবে।</p>
+
+            <div class="rule-box">
+                <strong>গঠন:</strong><br>
+                Sub + will have + Verb(V3) + Object
+            </div>
+
+            <div class="example-box">
+                <p>বাবা আসার আগেই আমি পড়া শেষ করব।<br>
+                I <strong>will have finished</strong> my lesson before father comes.</p>
+            </div>
+        `
+    },
+    {
+        title: "১৪. Future Perfect Continuous",
+        content: `
+            <h2>Future Perfect Continuous Tense</h2>
+            <p>ভবিষ্যতে কোনো কাজ দীর্ঘ সময় ধরে চলতে থাকবে। (এর ব্যবহার খুব কম)</p>
+
+            <div class="rule-box">
+                <strong>গঠন:</strong><br>
+                Sub + will have been + Verb(ing) + for/from + Time
+            </div>
+
+            <p>Example: I will have been doing the work for two days.</p>
+        `
+    },
+    {
+        title: "১৫. Negative & Interrogative (প্রশ্ন ও না-বোধক)",
+        content: `
+            <h2>কীভাবে প্রশ্ন ও না-বোধক করবেন?</h2>
+            
+            <h3>Present Indefinite:</h3>
+            <ul>
+                <li><strong>Negative:</strong> Do not / Does not. (He does not go.)</li>
+                <li><strong>Interrogative:</strong> Do / Does আগে আসবে। (Does he go?)</li>
+            </ul>
+
+            <h3>Past Indefinite:</h3>
+            <ul>
+                <li><strong>Negative:</strong> Did not + V1. (I did not go.)</li>
+                <li><strong>Interrogative:</strong> Did + Sub + V1? (Did I go?)</li>
+            </ul>
+
+            <div class="note-box">
+                মনে রাখবেন: Do, Does, Did ব্যবহার করলে মূল Verb-এর সাথে s/es বা Past form থাকে না। সর্বদা V1 হয়।
+            </div>
+        `
+    },
+    {
+        title: "১৬. Right Form of Verbs এর নিয়ম",
+        content: `
+            <h2>Tense অনুযায়ী Verb এর সঠিক রূপ</h2>
+            
+            <p>১. বর্তমানে কোনো কাজ চলছে (Now, at this moment) থাকলে Present Continuous হয়।</p>
+            <p>২. Yesterday, Last year, Last month থাকলে Past Indefinite হয়।</p>
+            <p>৩. Tomorrow, Next week থাকলে Future Indefinite হয়।</p>
+            <p>৪. Just, Already, Yet থাকলে Present Perfect হয়।</p>
+            
+            
+        `
+    },
+    {
+        title: "১৭. Stative Verbs (যেগুলোর Continuous হয় না)",
+        content: `
+            <h2>Stative Verbs</h2>
+            <p>কিছু Verb আছে যাদের সাথে সাধারণত 'ing' যোগ করে Continuous Tense করা যায় না। এগুলোকে Indefinite Tense এ রাখতে হয়।</p>
+
+            <div class="rule-box">
+                <strong>List:</strong> See, hear, smell, like, love, hate, want, know, believe.
+            </div>
+
+            <h3>Examples:</h3>
+            <ul>
+                <li>❌ I am seeing a bird. (ভুল)</li>
+                <li>✅ I see a bird. (সঠিক)</li>
+                <li>❌ He is wanting a pen. (ভুল)</li>
+                <li>✅ He wants a pen. (সঠিক)</li>
+            </ul>
+        `
+    },
+    {
+        title: "১৮. ১০০টি গুরুত্বপূর্ণ Verb List",
+        content: `
+            <h2>Verb Forms (V1, V2, V3)</h2>
+            <p>Tense পারার জন্য এই লিস্টটি মুখস্থ থাকা জরুরি।</p>
+
+            <table border="1">
+                <tr><th>V1 (Present)</th><th>V2 (Past)</th><th>V3 (Past Participle)</th></tr>
+                <tr><td>Go (যাওয়া)</td><td>Went</td><td>Gone</td></tr>
+                <tr><td>Eat (খাওয়া)</td><td>Ate</td><td>Eaten</td></tr>
+                <tr><td>Do (করা)</td><td>Did</td><td>Done</td></tr>
+                <tr><td>Come (আসা)</td><td>Came</td><td>Come</td></tr>
+                <tr><td>Write (লেখা)</td><td>Wrote</td><td>Written</td></tr>
+                <tr><td>See (দেখা)</td><td>Saw</td><td>Seen</td></tr>
+                <tr><td>Buy (কেনা)</td><td>Bought</td><td>Bought</td></tr>
+                <tr><td>Catch (ধরা)</td><td>Caught</td><td>Caught</td></tr>
+            </table>
+            <p>এরকম আরও Verb শিখতে হবে।</p>
+        `
+    },
+    {
+        title: "১৯. Translation Practice (অনুশীলন)",
+        content: `
+            <h2>নিজেরা চেষ্টা করুন (Answers নিচে)</h2>
+            <p>নিচের বাক্যগুলো ইংরেজিতে অনুবাদ করুন:</p>
+            <ol>
+                <li>সে গতকাল এসেছিল।</li>
+                <li>আমি এখন টিভি দেখছি।</li>
+                <li>সূর্য পশ্চিম দিকে অস্ত যায়।</li>
+                <li>তুমি কি স্কুলে যাবে?</li>
+                <li>সে দুই ঘণ্টা ধরে পড়ছে।</li>
+            </ol>
+
+            <div class="example-box">
+                <h3>উত্তরমালা:</h3>
+                <ol>
+                    <li>He came yesterday.</li>
+                    <li>I am watching TV now.</li>
+                    <li>The sun sets in the west.</li>
+                    <li>Will you go to school?</li>
+                    <li>He has been reading for 2 hours.</li>
+                </ol>
+            </div>
+        `
+    },
+    {
+        title: "২০. লেখক পরিচিতি ও সমাপ্তি",
+        content: `
+            <h2>ধন্যবাদান্তে</h2>
+            <div style="text-align:center;">
+                
+
+[Image of author]
+
+                <h3>মঞ্জুরুল হক</h3>
+                <p>প্রভাষক, অর্থনীতি</p>
+                <hr>
+                <p>📞 মোবাইল: ০১৭১৫২৪৭৫৮৮</p>
+                <p>💬 WhatsApp: 01715247588</p>
+                <p>📧 মেইল: monjurul.jusc@gmail.com</p>
+                <p>🌐 <a href="https://www.facebook.com/himel.hemu" target="_blank">ফেসবুক প্রোফাইল</a></p>
+            </div>
+            
+            <p style="text-align:center; margin-top:30px;">
+                এই Tense এর বইটি ভালো লাগলে বন্ধুদের সাথে শেয়ার করুন।
+            </p>
+        `
+    },
+{
+ title: '✨ সম্পূরক: Narration পরিবর্তনের সারসংক্ষেপ',
+ content: `<h2>মূল ধাপ</h2><div class="rule-box">
+  <p>১) Reporting verb: say → say, say to → tell, প্রশ্নে ask, আদেশে order/request, বিস্ময়ে exclaim।<br>
+  ২) Tense এক ধাপ পিছিয়ে: Present → Past, Past → Past Perfect, will → would, can → could। (Reporting verb Present/Future হলে Tense বদলায় না।)<br>
+  ৩) Person বদল: বক্তা অনুযায়ী I/we, শ্রোতা অনুযায়ী you।<br>
+  ৪) সময়/স্থানের শব্দ: now → then, today → that day, tomorrow → the next day, here → there, this → that।</p></div>
+  <p><strong>উদাহরণ:</strong> He said, “I am busy today.” → He said that he was busy that day.<br>
+  She said to me, “Do you like tea?” → She asked me if I liked tea.<br>
+  Teacher said, “Open your book.” → Teacher ordered to open the book.</p>`
+},
+{
+ title: '✨ সম্পূরক: Narration অনুশীলনী',
+ content: `<h2>✏️ অনুশীলনী (উত্তরসহ)</h2><p>আগে নিজে চেষ্টা করুন, তারপর উত্তর মিলিয়ে নিন।</p><ol><li>He said, “I will come tomorrow.”<br><strong>উত্তর:</strong> He said that he would come the next day.</li><li>She said to me, “Where do you live?”<br><strong>উত্তর:</strong> She asked me where I lived.</li><li>Mother said, “Do not waste time.”<br><strong>উত্তর:</strong> Mother advised not to waste time.</li><li>He said, “Hurrah! We have won.”<br><strong>উত্তর:</strong> He exclaimed with joy that they had won.</li></ol>`
+}
+];
