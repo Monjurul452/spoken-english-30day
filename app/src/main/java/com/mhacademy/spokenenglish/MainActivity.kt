@@ -5,9 +5,15 @@ import android.os.Build
 import android.os.Bundle
 import android.content.Intent
 import android.net.Uri
+import android.util.Log
+import android.webkit.ConsoleMessage
+import android.webkit.WebChromeClient
+import android.webkit.WebResourceError
 import android.webkit.WebResourceRequest
+import android.webkit.WebResourceResponse
 import android.webkit.WebView
 import android.webkit.WebViewClient
+import java.io.ByteArrayInputStream
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.BackHandler
@@ -573,6 +579,29 @@ fun RecallScreen(
 }
 
 
+/**
+ * Grammar pages are bundled in assets/grammar. They are served through a
+ * virtual https origin (intercepted below) instead of file:///android_asset:
+ * on modern Android WebViews, a file:// page is blocked from loading its
+ * relative subresources (CSS/JS/images) unless file-access-from-file-URLs is
+ * enabled, which left the Grammar screen blank on real devices while the
+ * same pages worked on the web. Serving via https://appassets... makes
+ * relative links, scripts and images resolve like on the web app.
+ */
+private const val GRAMMAR_ORIGIN = "https://appassets.androidplatform.net"
+
+private fun grammarMimeType(path: String): String = when {
+    path.endsWith(".html") -> "text/html"
+    path.endsWith(".css") -> "text/css"
+    path.endsWith(".js") -> "text/javascript"
+    path.endsWith(".json") -> "application/json"
+    path.endsWith(".jpg") || path.endsWith(".jpeg") -> "image/jpeg"
+    path.endsWith(".png") -> "image/png"
+    path.endsWith(".svg") -> "image/svg+xml"
+    path.endsWith(".webp") -> "image/webp"
+    else -> "application/octet-stream"
+}
+
 @Composable
 fun GrammarScreen() {
     var webView by remember { mutableStateOf<WebView?>(null) }
@@ -583,24 +612,102 @@ fun GrammarScreen() {
             WebView(ctx).apply {
                 settings.javaScriptEnabled = true
                 settings.allowFileAccess = true
+                @Suppress("DEPRECATION")
+                settings.allowFileAccessFromFileURLs = true
+                @Suppress("DEPRECATION")
+                settings.allowUniversalAccessFromFileURLs = true
                 settings.allowContentAccess = true
                 settings.domStorageEnabled = true
+                webChromeClient = object : WebChromeClient() {
+                    override fun onConsoleMessage(message: ConsoleMessage): Boolean {
+                        Log.d(
+                            "GrammarWebView",
+                            "${message.message()} (${message.sourceId()}:${message.lineNumber()})"
+                        )
+                        return true
+                    }
+                }
                 webViewClient = object : WebViewClient() {
+                    override fun shouldInterceptRequest(
+                        view: WebView?,
+                        request: WebResourceRequest?
+                    ): WebResourceResponse? {
+                        val uri = request?.url ?: return null
+                        if (uri.scheme != "https" ||
+                            uri.host != "appassets.androidplatform.net"
+                        ) return null
+                        val assetPath = uri.path?.removePrefix("/") ?: return null
+                        if (!assetPath.startsWith("grammar/")) return null
+                        return try {
+                            val stream = ctx.assets.open(assetPath)
+                            WebResourceResponse(
+                                grammarMimeType(assetPath), "UTF-8", stream
+                            )
+                        } catch (e: Exception) {
+                            Log.e("GrammarWebView", "Missing asset: $assetPath", e)
+                            WebResourceResponse(
+                                "text/html", "UTF-8",
+                                ByteArrayInputStream(
+                                    ("<html lang=\"bn\"><meta charset=\"UTF-8\">" +
+                                        "<body style=\"font-family:sans-serif;padding:24px\">" +
+                                        "<h2>পেজটি পাওয়া যায়নি</h2>" +
+                                        "<p>$assetPath</p>" +
+                                        "<p><a href=\"$GRAMMAR_ORIGIN/grammar/index.html\">" +
+                                        "📚 Grammar তালিকায় ফিরুন</a></p></body></html>")
+                                        .toByteArray(Charsets.UTF_8)
+                                )
+                            )
+                        }
+                    }
+
                     override fun shouldOverrideUrlLoading(
                         view: WebView?,
                         request: WebResourceRequest?
                     ): Boolean {
                         val url = request?.url?.toString() ?: return false
-                        return if (url.startsWith("file:///android_asset/")) {
+                        return if (url.startsWith(GRAMMAR_ORIGIN) ||
+                            url.startsWith("file:///android_asset/")
+                        ) {
                             false
                         } else {
                             // External links (e.g. MH Academy hub) open in the browser.
-                            ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
+                            try {
+                                ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
+                            } catch (e: Exception) {
+                                Log.e("GrammarWebView", "No browser for $url", e)
+                            }
                             true
                         }
                     }
+
+                    override fun onReceivedError(
+                        view: WebView?,
+                        request: WebResourceRequest?,
+                        error: WebResourceError?
+                    ) {
+                        super.onReceivedError(view, request, error)
+                        Log.e(
+                            "GrammarWebView",
+                            "Load error ${error?.errorCode} ${error?.description} " +
+                                "for ${request?.url}"
+                        )
+                        if (request?.isForMainFrame == true) {
+                            view?.loadDataWithBaseURL(
+                                "$GRAMMAR_ORIGIN/grammar/",
+                                "<html lang=\"bn\"><meta charset=\"UTF-8\">" +
+                                    "<body style=\"font-family:sans-serif;padding:24px\">" +
+                                    "<h2>Grammar লোড করা যায়নি</h2>" +
+                                    "<p>অ্যাপটি আবার খুলে চেষ্টা করুন। সমস্যা থাকলে " +
+                                    "ওয়েব সংস্করণে পড়ুন: " +
+                                    "spoken-english-30day-six.vercel.app</p>" +
+                                    "<p><a href=\"index.html\">আবার চেষ্টা করুন</a></p>" +
+                                    "</body></html>",
+                                "text/html", "UTF-8", null
+                            )
+                        }
+                    }
                 }
-                loadUrl("file:///android_asset/grammar/index.html")
+                loadUrl("$GRAMMAR_ORIGIN/grammar/index.html")
                 webView = this
             }
         },
